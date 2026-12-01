@@ -6,7 +6,6 @@ overlay.qrc \
 overlay-config.cmake \
 images/eebus.svg \
 images/leaf.svg \
-images/logo-wide.svg \
 images/relais.svg \
 packaging/android/appicon-legacy.svg \
 packaging/android/appicon.svg \
