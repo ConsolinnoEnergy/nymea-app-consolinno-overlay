@@ -49,6 +49,7 @@ class HemsManager : public QObject
     Q_PROPERTY(bool cloudConfigurationSupported READ cloudConfigurationSupported NOTIFY cloudConfigurationSupportedChanged)
     Q_PROPERTY(DevConfigPvSurplus *devConfigPvSurplus READ devConfigPvSurplus CONSTANT)
     Q_PROPERTY(WhiteGoodConfigurations *whiteGoodConfigurations READ whiteGoodConfigurations CONSTANT)
+    Q_PROPERTY(bool isHemsPro READ isHemsPro NOTIFY isHemsProChanged)
 
 public:
     enum HemsUseCase {
@@ -111,6 +112,7 @@ public:
     bool cloudConfigurationSupported() const;
     DevConfigPvSurplus *devConfigPvSurplus() const;
     WhiteGoodConfigurations *whiteGoodConfigurations() const;
+    bool isHemsPro() const;
 
     // write and read
     Q_INVOKABLE int setPvConfiguration(const QUuid &pvThingId, const QVariantMap &data);
@@ -157,6 +159,7 @@ signals:
     void batteryConfigurationChanged(BatteryConfiguration *configuration);
     void switchConfigurationChanged(SwitchConfiguration *configuration);
     void whiteGoodConfigurationChanged(WhiteGoodConfiguration *configuration);
+    void isHemsProChanged(bool isHemsPro);
 
     void setHousholdPhaseLimitReply(int commandId, const QString &error);
     void setRemoteConnectionEnabledReply(int commandId, const QString &error);
@@ -250,6 +253,7 @@ private:
     bool m_cloudConfigurationSupported = false;
     DevConfigPvSurplus *m_devConfigPvSurplus = nullptr;
     WhiteGoodConfigurations *m_whiteGoodConfigurations = nullptr;
+    bool m_isHemsPro = false;
 
     void initJsonRpcCommunication();
     void onThingManagerFetchingDataChanged();

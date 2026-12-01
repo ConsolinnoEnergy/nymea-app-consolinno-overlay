@@ -1165,6 +1165,11 @@ WhiteGoodConfigurations *HemsManager::whiteGoodConfigurations() const
     return m_whiteGoodConfigurations;
 }
 
+bool HemsManager::isHemsPro() const
+{
+    return m_isHemsPro;
+}
+
 int HemsManager::setDevConfigPvSurplus(const QVariantMap &data)
 {
     QVariantMap config;
