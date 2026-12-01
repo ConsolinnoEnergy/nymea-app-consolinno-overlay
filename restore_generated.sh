@@ -86,6 +86,7 @@ terms_of_use_de_DE.html \
 rm -rf styles/light/fonts
 rm -rf styles/dark/fonts
 rm -f LICENSE.DMSans LICENSE.Poppins LICENSE.NotoSans LICENSE.Roboto
+rm -f styles/light/logo-wide-pro.svg styles/dark/logo-wide-pro.svg
 rm -f packaging/appimage/Q.HOME-CONTROL.desktop
 rm -f packaging/appimage/Zewo-Dynamics.desktop
 rm -rf packaging/windows/packages/de.qcells.qhomecontrol/
