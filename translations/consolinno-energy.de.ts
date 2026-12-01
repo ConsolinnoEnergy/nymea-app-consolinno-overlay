@@ -1575,7 +1575,7 @@
 &lt;p&gt;Version %1&lt;/p&gt;
 &lt;h4&gt;Neu&lt;/h4&gt;
 &lt;ul&gt;
-&lt;li&gt;Neue Statistik mit Energiebilanz, KPIs und Verbrauchshistorie: &lt;a href=&apos;https://youtu.be/_OMO10xFEkI&apos;&gt;Kurzes Erklärvideo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Neue Statistik mit Energiebilanz, KPIs und Verbrauchshistorie: %2&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;Vorbereitung der Fahrplan-Verarbeitung&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;Unterstützung von bis zu drei Wallboxen&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;Kein manuelles Aktivieren mehr: Die Remoteverbindung wird automatisch eingerichtet&lt;/li&gt;
@@ -1586,6 +1586,11 @@
 &lt;li&gt;Lademodus kann jetzt auch ohne angeschlossenes Fahrzeug eingestellt und geändert werden&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;Allgemeine Verbesserungen bei Leistung und Benutzerfreundlichkeit&lt;/li&gt;
 &lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <location filename="../mainviews/CoDashboardView.qml" line="390"/>
+        <source>Short tutorial video</source>
+        <translation>Kurzes Erklärvideo</translation>
     </message>
     <message>
         <location filename="../mainviews/CoDashboardView.qml" line="400"/>

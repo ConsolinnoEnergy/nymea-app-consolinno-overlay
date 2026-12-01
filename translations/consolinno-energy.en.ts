@@ -1565,7 +1565,7 @@
 &lt;p&gt;Version %1&lt;/p&gt;
 &lt;h4&gt;New&lt;/h4&gt;
 &lt;ul&gt;
-&lt;li&gt;New statistics dashboard with energy balance, KPIs, and consumption history: &lt;a href=&apos;https://youtu.be/_OMO10xFEkI&apos;&gt;Short tutorial video&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;New statistics dashboard with energy balance, KPIs, and consumption history: %2&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;Preparation for schedule processing&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;Support for up to three wallboxes&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;No manual activation required: The remote connection is automatically configured&lt;/li&gt;
@@ -1576,6 +1576,11 @@
 &lt;li&gt;Charging modes can now be configured and changed without a connected vehicle&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;General performance and usability improvements&lt;/li&gt;
 &lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <location filename="../mainviews/CoDashboardView.qml" line="390"/>
+        <source>Short tutorial video</source>
+        <translation>Short tutorial video</translation>
     </message>
     <message>
         <location filename="../mainviews/CoDashboardView.qml" line="400"/>

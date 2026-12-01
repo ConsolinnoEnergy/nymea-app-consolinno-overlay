@@ -7,6 +7,7 @@ ConfigurationBase {
     systemName: "Leaflet HEMS"
     appName: "Consolinno HEMS"
     appId: "hems.consolinno.energy"
+    readonly property bool showReleaseNotesVideo: true
 
     connectionWizard: "/ui/wizards/ConnectionWizard.qml"
 
