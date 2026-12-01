@@ -386,7 +386,7 @@ Your %3 Team")
                         title: qsTr("The app has been updated.")
                         message: qsTr('CHANGENOTIFICATION_PLACEHOLDER')
                                 .arg(appVersion)
-                                .arg(Configuration.showReleaseNotesVideo
+                                .arg(Configuration.branding === "consolinno"
                                      ? "<a href='https://youtu.be/_OMO10xFEkI'>" + qsTr("Short tutorial video") + "</a>"
                                      : "")
                         messageTextFormat: Text.RichText

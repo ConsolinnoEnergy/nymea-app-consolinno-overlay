@@ -1565,7 +1565,7 @@
 &lt;p&gt;Version %1&lt;/p&gt;
 &lt;h4&gt;New&lt;/h4&gt;
 &lt;ul&gt;
-&lt;li&gt;New statistics dashboard with energy balance, KPIs, and consumption history: %2&lt;/li&gt;
+&lt;li&gt;New statistics dashboard with energy balance, KPIs, and consumption history %2&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;Preparation for schedule processing&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;Support for up to three wallboxes&lt;/li&gt;
 &lt;li style=&quot;margin-top: 8px&quot;&gt;No manual activation required: The remote connection is automatically configured&lt;/li&gt;
