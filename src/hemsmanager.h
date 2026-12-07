@@ -30,6 +30,9 @@ class HemsManager : public QObject
     Q_PROPERTY(bool fetchingData READ fetchingData NOTIFY fetchingDataChanged)
 
     Q_PROPERTY(bool available READ available NOTIFY availableChanged)
+    Q_PROPERTY(QVariantMap featureStatus READ featureStatus NOTIFY featureStatusChanged)
+    Q_PROPERTY(bool proFeaturesAvailable READ proFeaturesAvailable NOTIFY proFeaturesAvailableChanged)
+    Q_PROPERTY(QList<QUuid> proRestrictedThingClassIds READ proRestrictedThingClassIds NOTIFY proRestrictedThingClassIdsChanged)
     Q_PROPERTY(HemsUseCases availableUseCases READ availableUseCases NOTIFY availableUseCasesChanged)
     Q_PROPERTY(uint housholdPhaseLimit READ housholdPhaseLimit NOTIFY housholdPhaseLimitChanged)
     Q_PROPERTY(bool remoteConnectionEnabled READ remoteConnectionEnabled NOTIFY remoteConnectionEnabledChanged)
@@ -78,6 +81,10 @@ public:
 
     bool available() const;
     bool fetchingData() const;
+    QVariantMap featureStatus() const;
+    bool proFeaturesAvailable() const;
+    QList<QUuid> proRestrictedThingClassIds() const;
+    Q_INVOKABLE bool canSetUpThingClass(ThingClass *thingClass) const;
 
     HemsUseCases availableUseCases() const;
 
@@ -140,6 +147,9 @@ signals:
     void engineChanged();
     void availableChanged();
     void fetchingDataChanged();
+    void featureStatusChanged();
+    void proFeaturesAvailableChanged();
+    void proRestrictedThingClassIdsChanged();
 
     void availableUseCasesChanged(HemsUseCases availableUseCases);
     void housholdPhaseLimitChanged(uint housholdPhaseLimit);
@@ -188,6 +198,8 @@ private slots:
     Q_INVOKABLE void getAvailableUseCasesResponse(int commandId, const QVariantMap &data);
     Q_INVOKABLE void getHousholdPhaseLimitResponse(int commandId, const QVariantMap &data);
     Q_INVOKABLE void getRemoteConnectionEnabledResponse(int commandId, const QVariantMap &data);
+    Q_INVOKABLE void getFeatureStatusResponse(int commandId, const QVariantMap &data);
+    Q_INVOKABLE void getFeatureStatusIntrospectionResponse(int commandId, const QVariantMap &data);
 
     Q_INVOKABLE void getHeatingConfigurationsResponse(int commandId, const QVariantMap &data);
     Q_INVOKABLE void getChargingConfigurationsResponse(int commandId, const QVariantMap &data);
@@ -229,6 +241,10 @@ private:
     QPointer<Engine> m_engine = nullptr;
     bool m_fetchingData = false;
     bool m_available = false;
+    QVariantMap m_featureStatus;
+    bool m_proFeaturesAvailable = false;
+    int m_featureStatusRequest = -1;
+    int m_featureStatusIntrospectionRequest = -1;
 
     HemsUseCases m_availableUseCases;
     uint m_housholdPhaseLimit = 25;
@@ -253,6 +269,9 @@ private:
 
     void initJsonRpcCommunication();
     void onThingManagerFetchingDataChanged();
+    void resetFeatureStatus();
+    void updateFeatureStatus(const QVariantMap &data);
+    void setProFeaturesAvailable(bool available);
 
     void addOrUpdateHeatingConfiguration(const QVariantMap &configurationMap);
     void addOrUpdateChargingConfiguration(const QVariantMap &configurationMap);

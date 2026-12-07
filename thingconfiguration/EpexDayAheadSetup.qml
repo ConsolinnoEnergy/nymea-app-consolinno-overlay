@@ -61,6 +61,10 @@ Page {
         property var params: []
 
         function pairThing() {
+            if (!root.thing && !hemsManager.canSetUpThingClass(root.thingClass)) {
+                console.warn("Cannot set up thing class: Pro feature unavailable", root.thingClass.id);
+                return;
+            }
             if (root.thingClass.setupMethod !== 0) {
                 console.warn("Unexpected setup method for ", root.thingClass.displayName);
                 return;

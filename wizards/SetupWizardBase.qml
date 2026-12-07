@@ -91,6 +91,10 @@ Page {
         property var thing: null
 
         function pairThing(thingClass, thing) {
+            if (!thing && !hemsManager.canSetUpThingClass(thingClass)) {
+                console.warn("Cannot set up thing class: Pro feature unavailable", thingClass.id);
+                return;
+            }
             d.thing = thing
 
             switch (thingClass.setupMethod) {
@@ -303,6 +307,7 @@ Page {
                             filterInterface: root.filterInterface
                             includeProvidedInterfaces: true
                             filterString: thingClassChooser.filterText
+                            hiddenThingClassIds: hemsManager.proRestrictedThingClassIds
                         }
 
                         delegate: CoCard {
@@ -318,6 +323,11 @@ Page {
                         }
 
                         onAccepted: {
+                            const selectedClass = engine.thingManager.thingClasses.getThingClass(thingClassChooser.selection);
+                            if (!hemsManager.canSetUpThingClass(selectedClass)) {
+                                console.warn("Cannot set up thing class: Pro feature unavailable", thingClassChooser.selection);
+                                return;
+                            }
                             if (root.deviceLimit > 0 && deviceRepeater.model.count >= root.deviceLimit) {
                                 deviceLimitPopup.open();
                                 return;
