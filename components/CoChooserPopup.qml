@@ -37,7 +37,11 @@ CoOverlay {
 
     property alias searchLabelText: filterInput.labelText
     property alias listHeaderText: selectionGroup.headerText
-    property alias filterText: filterInput.textField.displayText
+    // Binding instead of alias: the QML compiler rejects alias targets that
+    // traverse a property alias of another component (CoInputField.textField),
+    // which made the whole chooser, CoParamDelegate and the setup wizard fail
+    // to load ("Invalid alias target: displayText").
+    readonly property string filterText: filterInput.textField.displayText
 
     searchLabelText: qsTr("Search")
 
