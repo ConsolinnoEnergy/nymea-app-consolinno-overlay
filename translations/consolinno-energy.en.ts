@@ -1583,82 +1583,82 @@
         <translation>Short tutorial video</translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="400"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="404"/>
         <source>Live status</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="521"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="525"/>
         <source>Solar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="545"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="549"/>
         <source>Grid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="568"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="572"/>
         <source>Battery</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="590"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="594"/>
         <source>Consumption</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="620"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="624"/>
         <source>Energy status</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="630"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="634"/>
         <source>Self-sufficiency</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="641"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="645"/>
         <source>Self-consumption</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="683"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="687"/>
         <source>Inverters</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="728"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="732"/>
         <source>Batteries</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="781"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="785"/>
         <source>Heating</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="832"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="836"/>
         <source>Mobility</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="890"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="894"/>
         <source>Home appliances</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="931"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="935"/>
         <source>Other consumers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="978"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="982"/>
         <source>Unallocated consumption</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="542"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="546"/>
         <source>Feed-in</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1677,7 +1677,7 @@ Your %3 Team</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="544"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="548"/>
         <source>Grid import</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1863,150 +1863,150 @@ Your %3 Team</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="856"/>
+        <location filename="../mainviews/CoStatsView.qml" line="889"/>
         <source>History</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="328"/>
+        <location filename="../mainviews/CoStatsView.qml" line="343"/>
         <source>Metrics</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="344"/>
+        <location filename="../mainviews/CoStatsView.qml" line="359"/>
         <source>Self-sufficiency</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="350"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1575"/>
+        <location filename="../mainviews/CoStatsView.qml" line="365"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1608"/>
         <source>Self-consumption</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="356"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1280"/>
+        <location filename="../mainviews/CoStatsView.qml" line="371"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1313"/>
         <source>Feed-in</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="362"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1247"/>
+        <location filename="../mainviews/CoStatsView.qml" line="377"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1280"/>
         <source>Grid import</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="429"/>
+        <location filename="../mainviews/CoStatsView.qml" line="444"/>
         <source>Energy balance</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="439"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1257"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1536"/>
+        <location filename="../mainviews/CoStatsView.qml" line="454"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1290"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1569"/>
         <source>Consumption</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="775"/>
+        <location filename="../mainviews/CoStatsView.qml" line="808"/>
         <source> and </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="776"/>
+        <location filename="../mainviews/CoStatsView.qml" line="809"/>
         <source>&lt;b&gt;Battery in&lt;/b&gt; and &lt;b&gt;Battery out&lt;/b&gt; only include %1&lt;b&gt;.&lt;/b&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1224"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1257"/>
         <source>Solar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1236"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1332"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1269"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1365"/>
         <source>Battery out</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1268"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1301"/>
         <source>Battery in</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1316"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1349"/>
         <source>Solar self-consumption</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1343"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1376"/>
         <source>Grid Import</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1503"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1536"/>
         <source>Production</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1555"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1588"/>
         <source>To grid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1673"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1706"/>
         <source>W%1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1795"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1828"/>
         <source>kWh</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1903"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1936"/>
         <source>kW</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1839"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1846"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1849"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1925"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1872"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1879"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1882"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1958"/>
         <source>d</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1928"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1961"/>
         <source></source>
         <comment>Placeholder for German &quot;Uhr&quot;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1545"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1578"/>
         <source>To battery</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1513"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1585"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1546"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1618"/>
         <source>From battery</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1523"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1594"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1556"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1627"/>
         <source>From grid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1294"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1327"/>
         <source>Battery SoC</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoStatsView.qml" line="1395"/>
-        <location filename="../mainviews/CoStatsView.qml" line="1623"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1428"/>
+        <location filename="../mainviews/CoStatsView.qml" line="1656"/>
         <source>Other consumption</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2090,7 +2090,7 @@ Your %3 Team</source>
 <context>
     <name>ConEMSState</name>
     <message>
-        <location filename="../thingconfiguration/ConEMSState.qml" line="61"/>
+        <location filename="../thingconfiguration/ConEMSState.qml" line="60"/>
         <source>ConEMS State</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2098,23 +2098,28 @@ Your %3 Team</source>
 <context>
     <name>Configuration</name>
     <message>
-        <location filename="../Configuration.qml" line="159"/>
+        <location filename="../Configuration.qml" line="280"/>
         <source>Help</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../Configuration.qml" line="137"/>
+        <location filename="../Configuration.qml" line="255"/>
         <source>Dashboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../Configuration.qml" line="138"/>
+        <location filename="../Configuration.qml" line="256"/>
         <source>History</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../Configuration.qml" line="140"/>
+        <location filename="../Configuration.qml" line="258"/>
         <source>History old</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../Configuration.qml" line="259"/>
+        <source>Settings</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4015,47 +4020,47 @@ Use a timeout value greater or equal to 10 ms.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="308"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="307"/>
         <source>MQTT broker</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="266"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="265"/>
         <source>Web server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="280"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="279"/>
         <source>ZigBee</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="294"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="293"/>
         <source>Z-Wave</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="198"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="197"/>
         <source>Modbus RTU</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="209"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="208"/>
         <source>Plugins</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="321"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="320"/>
         <source>Developer tools</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="220"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="219"/>
         <source>Log viewer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="235"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="234"/>
         <source>About %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4125,7 +4130,7 @@ Use a timeout value greater or equal to 10 ms.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="247"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="246"/>
         <source>Developer settings</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4136,7 +4141,7 @@ Use a timeout value greater or equal to 10 ms.</source>
     </message>
     <message>
         <location filename="../ConsolinnoSettingsPage.qml" line="123"/>
-        <location filename="../ConsolinnoSettingsPage.qml" line="322"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="321"/>
         <source>Access tools for debugging and error reporting.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4156,42 +4161,42 @@ Use a timeout value greater or equal to 10 ms.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="199"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="198"/>
         <source>Configure Modbus RTU master interfaces.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="210"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="209"/>
         <source>List and cofigure installed plugins.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="221"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="220"/>
         <source>View system log.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="236"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="235"/>
         <source>Find server UUID, versions and licence information.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="267"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="266"/>
         <source>Configure the web server.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="281"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="280"/>
         <source>Configure ZigBee networks.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="295"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="294"/>
         <source>Configure Z-Wave networks.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="309"/>
+        <location filename="../ConsolinnoSettingsPage.qml" line="308"/>
         <source>Configure the MQTT broker.</source>
         <translation type="unfinished"></translation>
     </message>
