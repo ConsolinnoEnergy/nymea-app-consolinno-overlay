@@ -137,6 +137,7 @@ StackView {
                                     engine: _engine
                                     filterInterface: "dynamicelectricitypricing"
                                     includeProvidedInterfaces: true
+                                    hiddenThingClassIds: hemsManager.proRestrictedThingClassIds
                                 }
                             }
 
@@ -151,6 +152,10 @@ StackView {
                                                                     null
 
                                 onClicked: {
+                                    if (!hemsManager.canSetUpThingClass(thingClass)) {
+                                        console.warn("Cannot set up thing class: Pro feature unavailable");
+                                        return;
+                                    }
                                     var isEpexDayAheadThing =
                                             thingClass.id.toString() === root.epexDayAheadThingClassId;
                                     var pageUrl = isEpexDayAheadThing ?

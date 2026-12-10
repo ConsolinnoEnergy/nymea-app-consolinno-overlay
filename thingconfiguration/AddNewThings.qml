@@ -20,6 +20,13 @@ Page {
     property var thingsListId: []
     property Thing thingDevice
 
+    function combinedHiddenThingClassIds(limitedIds, proIds) {
+        let ids = limitedIds.slice();
+        for (let i = 0; i < proIds.length; ++i)
+            ids.push(proIds[i]);
+        return ids;
+    }
+
     function refreshAllDelegates() {
         for (let i = 0; i < baseInterfaceRepeater.count; ++i) {
             let item = baseInterfaceRepeater.itemAt(i);
@@ -54,6 +61,10 @@ Page {
     }
 
     function startWizard(thingClass) {
+        if (!hemsManager.canSetUpThingClass(thingClass)) {
+            console.warn("Cannot set up thing class: Pro feature unavailable", thingClass.id);
+            return;
+        }
         var page = pageStack.push(Qt.resolvedUrl("ConsolinnoSetupWizard.qml"), {thingClass: thingClass});
         page.done.connect(function() {
             var thingPage = "";
@@ -237,6 +248,8 @@ Page {
                         headerText: app.interfaceToString(modelData)
                         visible: thingClassesProxy.count > 0
 
+                        property var limitedThingClassIds: []
+
                         Component.onCompleted: {
                             refresh();
                         }
@@ -267,7 +280,7 @@ Page {
                             for (let i = 0; i < thingClassesProxyElectrics.count; i++) {
                                 thingsListId[thingsListId.length] = thingClassesProxyElectrics.get(i).id.toString();
                             }
-                            thingClassesProxy.hiddenThingClassIds = thingsListId;
+                            limitedThingClassIds = thingsListId;
                         }
 
                         ThingClassesProxy {
@@ -275,6 +288,7 @@ Page {
                             engine: _engine
                             shownThingClassIds: d.baseInterfacesWithThingClasses[modelData]
                             filterString: filterField.displayText
+                            hiddenThingClassIds: root.combinedHiddenThingClassIds(limitedThingClassIds, hemsManager.proRestrictedThingClassIds)
                         }
 
                         ColumnLayout {

@@ -1196,8 +1196,9 @@ QList<QUuid> HemsManager::proRestrictedThingClassIds() const
     if (m_engine && m_featureStatusKnown && !m_proFeaturesAvailable) {
         const auto thingClasses = m_engine->thingManager()->thingClasses()->thingClasses();
         for (const auto &thingClass : thingClasses) {
-            if (!canSetUpThingClass(thingClass))
+            if (!canSetUpThingClass(thingClass)) {
                 ids.append(thingClass->id());
+            }
         }
     }
     return ids;
