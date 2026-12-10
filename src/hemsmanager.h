@@ -49,7 +49,8 @@ class HemsManager : public QObject
     Q_PROPERTY(bool cloudConfigurationSupported READ cloudConfigurationSupported NOTIFY cloudConfigurationSupportedChanged)
     Q_PROPERTY(DevConfigPvSurplus *devConfigPvSurplus READ devConfigPvSurplus CONSTANT)
     Q_PROPERTY(WhiteGoodConfigurations *whiteGoodConfigurations READ whiteGoodConfigurations CONSTANT)
-    Q_PROPERTY(bool isHemsPro READ isHemsPro NOTIFY isHemsProChanged)
+    Q_PROPERTY(bool proFeaturesAvailable READ proFeaturesAvailable NOTIFY proFeaturesAvailableChanged)
+    Q_PROPERTY(QList<QUuid> proRestrictedThingClassIds READ proRestrictedThingClassIds NOTIFY proRestrictedThingClassIdsChanged)
 
 public:
     enum HemsUseCase {
@@ -112,7 +113,10 @@ public:
     bool cloudConfigurationSupported() const;
     DevConfigPvSurplus *devConfigPvSurplus() const;
     WhiteGoodConfigurations *whiteGoodConfigurations() const;
-    bool isHemsPro() const;
+    bool proFeaturesAvailable() const;
+    QList<QUuid> proRestrictedThingClassIds() const;
+
+    Q_INVOKABLE bool canSetUpThingClass(ThingClass *thingClass) const;
 
     // write and read
     Q_INVOKABLE int setPvConfiguration(const QUuid &pvThingId, const QVariantMap &data);
@@ -159,7 +163,8 @@ signals:
     void batteryConfigurationChanged(BatteryConfiguration *configuration);
     void switchConfigurationChanged(SwitchConfiguration *configuration);
     void whiteGoodConfigurationChanged(WhiteGoodConfiguration *configuration);
-    void isHemsProChanged(bool isHemsPro);
+    void proFeaturesAvailableChanged(bool proFeaturesAvailable);
+    void proRestrictedThingClassIdsChanged();
 
     void setHousholdPhaseLimitReply(int commandId, const QString &error);
     void setRemoteConnectionEnabledReply(int commandId, const QString &error);
@@ -191,6 +196,7 @@ private slots:
     Q_INVOKABLE void getAvailableUseCasesResponse(int commandId, const QVariantMap &data);
     Q_INVOKABLE void getHousholdPhaseLimitResponse(int commandId, const QVariantMap &data);
     Q_INVOKABLE void getRemoteConnectionEnabledResponse(int commandId, const QVariantMap &data);
+    Q_INVOKABLE void getFeatureStatusResponse(int commandId, const QVariantMap &data);
 
     Q_INVOKABLE void getHeatingConfigurationsResponse(int commandId, const QVariantMap &data);
     Q_INVOKABLE void getChargingConfigurationsResponse(int commandId, const QVariantMap &data);
@@ -253,7 +259,8 @@ private:
     bool m_cloudConfigurationSupported = false;
     DevConfigPvSurplus *m_devConfigPvSurplus = nullptr;
     WhiteGoodConfigurations *m_whiteGoodConfigurations = nullptr;
-    bool m_isHemsPro = false;
+    bool m_proFeaturesAvailable = false;
+    bool m_featureStatusKnown = false;
 
     void initJsonRpcCommunication();
     void onThingManagerFetchingDataChanged();
@@ -273,6 +280,10 @@ private:
 
     void updateAvailableUsecases(const QStringList &useCasesList);
     HemsManager::HemsUseCases unpackUseCases(const QStringList &useCasesList);
+
+    void resetFeatureStatus();
+    void updateFeatureStatus(const QVariantMap &data);
+    void setFeatureStatus(bool known, bool pro);
 };
 
 Q_DECLARE_OPERATORS_FOR_FLAGS(HemsManager::HemsUseCases)
