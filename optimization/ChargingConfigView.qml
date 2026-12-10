@@ -1602,6 +1602,7 @@ GenericConfigPage {
                                 labelText: qsTr("Current price")
                                 iconLeft: Qt.resolvedUrl("qrc:/icons/euro.svg")
                                 iconLeftColor: Style.colors.brand_Basic_Icon
+                                interactive: false
                                 text: dpThing ?
                                           currentPrice.toLocaleString(Qt.locale(), 'f', 2) + " ct/kWh" :
                                           "—"
