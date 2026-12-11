@@ -1913,20 +1913,19 @@ void HemsManager::updateFeatureStatus(const QVariantMap &data)
     // Check if response is valid
     if (!data.contains("active") ||
         !data.contains("subscriptionType") ||
-        !data.contains("error") ||
         data.value("active").metaType().id() != QMetaType::Bool ||
-        data.value("subscriptionType").metaType().id() != QMetaType::QString ||
-        data.value("error").metaType().id() != QMetaType::QString) {
+        data.value("subscriptionType").metaType().id() != QMetaType::QString) {
         qCWarning(dcHems()) << "Invalid feature status response:" << data;
         resetFeatureStatus();
         return;
     }
 
-    const auto errorString = data.value("error").toString();
-    if (!errorString.isEmpty()) {
-        qCWarning(dcHems()) << "Error getting feature status:" << errorString;
-        resetFeatureStatus();
-        return;
+    if (data.contains("error") &&
+        data.value("error").metaType().id() == QMetaType::QString) {
+        const auto errorString = data.value("error").toString();
+        if (!errorString.isEmpty()) {
+            qCWarning(dcHems()) << "Feature status error:" << errorString;
+        }
     }
 
     const auto active = data.value("active").toBool();
