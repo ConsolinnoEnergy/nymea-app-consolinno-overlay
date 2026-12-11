@@ -123,6 +123,7 @@ StackView {
                                 topMargin: 0
                                 visible: dynElectricThings.count === 0
                                 text: qsTr("There is no rate set up yet.")
+                                interactive: false
                             }
 
                             CoComboBox {
