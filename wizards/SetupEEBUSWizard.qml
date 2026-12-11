@@ -533,6 +533,13 @@ Page {
                 _handled = true
                 waitTimer.stop()
 
+                if (!hemsManager.canSetUpThingClass(childThing.thingClass)) {
+                    engine.thingManager.removeThing(gatewayThingId, ThingManager.RemovePolicyCascade)
+                    d2.errorText = qsTr("Setup requires the Pro feature.")
+                    d2.state = "limit_error"
+                    return
+                }
+
                 var classId = normalizeUuid(childThing.thingClassId)
                 var isEvCharger = (classId === "15e6bb51-ef91-4668-9f6f-a43413d4ee4b")
                 var isHeatPump  = (classId === "a6273bc4-6ee4-4b76-ba20-edb3c054f158")
