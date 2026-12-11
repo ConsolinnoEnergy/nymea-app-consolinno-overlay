@@ -656,7 +656,15 @@ Your %3 Team")
                                 property Thing thing: dynamicPricingThing
                                 readonly property State currentMarketPriceState: thing ? thing.stateByName("currentTotalCost") : null
                                 readonly property double currentMarketPrice: currentMarketPriceState ? currentMarketPriceState.value.toFixed(2) : 0
-                                visible: dynamicPricingThing ? true : false
+                                readonly property bool isFixedPrice: {
+                                    if (!thing) { return true; }
+                                    if (thing.thingClassId.toString() !==
+                                            "{55a02e3d-73cd-4e64-a4d3-9690a107a858}") {
+                                        return false;
+                                    }
+                                    return !thing.paramByName("variableGridFeesToggle").value;
+                                }
+                                visible: thing ? true : false
                                 text: thing ? thing.name : ""
                                 unit: "ct/kWh"
                                 value: {
@@ -672,7 +680,9 @@ Your %3 Team")
                                     return v.toLocaleString(Qt.locale(), 'f', decimals);
                                 }
                                 icon: Qt.resolvedUrl("/icons/euro.svg")
+                                clickable: !isFixedPrice
                                 onClicked: {
+                                    if (isFixedPrice) { return; }
                                     pageStack.push("/ui/devicepages/PageWraper.qml",
                                                    { "thing": thing });
                                 }
