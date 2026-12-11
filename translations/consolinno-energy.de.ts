@@ -85,7 +85,7 @@
         <translation>Gerät hinzufügen</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/AddNewThings.qml" line="217"/>
+        <location filename="../thingconfiguration/AddNewThings.qml" line="223"/>
         <source>Search</source>
         <translation>Suche</translation>
     </message>
@@ -676,7 +676,7 @@
     </message>
     <message>
         <location filename="../optimization/ChargingConfigView.qml" line="1016"/>
-        <location filename="../optimization/ChargingConfigView.qml" line="2075"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="2076"/>
         <source>Please select a car</source>
         <translation>Bitte wählen Sie ein Auto aus</translation>
     </message>
@@ -813,17 +813,17 @@
         <translation>Pausieren</translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="1726"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="1727"/>
         <source>No data available</source>
         <translation>Keine Daten verfügbar</translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="2003"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="2004"/>
         <source>No prices available, yet</source>
         <translation>Noch keine Preise verfügbar</translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="2022"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="2023"/>
         <source>ct/kWh</source>
         <translation>ct/kWh</translation>
     </message>
@@ -1003,12 +1003,12 @@
         <translation>Aktueller Preis</translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="1613"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="1614"/>
         <source>&quot;Charging&quot; price limit</source>
         <translation>Preisgrenze „Laden“</translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="1614"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="1615"/>
         <source>Deviation from the 48-h average (in %) at which charging takes place. Currently corresponds to %1 ct/kWh.</source>
         <translation>Abweichung vom 48-h-Durchschnitt (in %) bei der geladen wird. Entspricht aktuell %1 ct/kWh.</translation>
     </message>
@@ -1625,37 +1625,37 @@
         <translation>Eigenverbrauch</translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="687"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="697"/>
         <source>Inverters</source>
         <translation>Wechselrichter</translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="732"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="742"/>
         <source>Batteries</source>
         <translation>Batterien</translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="785"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="795"/>
         <source>Heating</source>
         <translation>Heizen</translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="836"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="846"/>
         <source>Mobility</source>
         <translation>Mobilität</translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="894"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="904"/>
         <source>Home appliances</source>
         <translation>Haushaltsgeräte</translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="935"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="945"/>
         <source>Other consumers</source>
         <translation>Weitere Verbraucher</translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="982"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="992"/>
         <source>Unallocated consumption</source>
         <translation>Verbrauch ohne Zuordnung</translation>
     </message>
@@ -4112,16 +4112,6 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
         <translation>Development</translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="83"/>
-        <source>Dynamic electricity tariff</source>
-        <translation>Dynamischer Stromtarif</translation>
-    </message>
-    <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="84"/>
-        <source>Set up a dynamic electicity tariff for the system to operate with.</source>
-        <translation>Richte einen dynamischen Stromtarif ein, mit dem das System arbeiten soll.</translation>
-    </message>
-    <message>
         <location filename="../ConsolinnoSettingsPage.qml" line="92"/>
         <source>Grid-supportive control</source>
         <translation>Netzdienlichkeit</translation>
@@ -4155,6 +4145,16 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
         <location filename="../ConsolinnoSettingsPage.qml" line="56"/>
         <source>Optimize devices and system behavior.</source>
         <translation>Optimiere Geräte und Systemverhalten.</translation>
+    </message>
+    <message>
+        <location filename="../ConsolinnoSettingsPage.qml" line="83"/>
+        <source>Tariffs and export payments</source>
+        <translation>Tarife und Vergütung</translation>
+    </message>
+    <message>
+        <location filename="../ConsolinnoSettingsPage.qml" line="84"/>
+        <source>Configure the electricity tariff and export tariff that the system should use.</source>
+        <translation>Konfiguriere Stromtarif und Einspeisevergütung, mit denen das System arbeiten soll.</translation>
     </message>
     <message>
         <location filename="../ConsolinnoSettingsPage.qml" line="123"/>
@@ -4289,93 +4289,93 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
     </message>
     <message>
         <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="397"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="549"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="618"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="693"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="550"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="619"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="694"/>
         <source>Reconfigure %1</source>
         <translation>Konfiguriere %1</translation>
     </message>
     <message>
         <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="397"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="549"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="618"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="693"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="550"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="619"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="694"/>
         <source>Set up %1</source>
         <translation>%1 einrichten</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="434"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="454"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="445"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="465"/>
         <source>Please change name if necessary</source>
         <translation>Wenn notwendig, bitte den Namen ändern</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="459"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="479"/>
         <source>Thing parameters</source>
         <translation>Geräteparameter</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="530"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="410"/>
         <source>Reset values to default</source>
         <translation>Werte auf Standard zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="714"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="715"/>
         <source>“%1” reconfigured!</source>
         <translation>„%1“ neu eingerichtet!</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="714"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="715"/>
         <source>“%1” added!</source>
         <translation>„%1“ hinzugefügt!</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="723"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="724"/>
         <source>All done. You can now start using “%1”.</source>
         <translation>Sie können „%1“ nun benutzen.</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="404"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="556"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="423"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="557"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="574"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="575"/>
         <source>Login required</source>
         <translation>Anmeldung erforderlich</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="591"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="592"/>
         <source>Username</source>
         <translation>Benutzername</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="629"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="630"/>
         <source>OAuth is not supported on this platform. Please use this app on a different device to set up this thing.</source>
         <translation>OAuth wird auf diesem System nicht unterstützt. Bitte benutze diese App auf einem anderen Gerät um dieses &quot;Thing&quot; einzurichten.</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="715"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="716"/>
         <source>Uh oh</source>
         <translation>Uh oh</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="723"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="724"/>
         <source>Something went wrong setting up this thing...</source>
         <translation>Etwas ist schiefgelaufen...</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="676"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="677"/>
         <source>Retry</source>
         <translation>Erneut versuchen</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="686"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="687"/>
         <source>Ok</source>
         <translation>Ok</translation>
     </message>
@@ -4930,37 +4930,48 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
 <context>
     <name>DynamicElectricityRate</name>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="41"/>
-        <source>Dynamic electricity tariff</source>
-        <translation>Dynamischer Stromtarif</translation>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="54"/>
+        <source>Tariff and export payments</source>
+        <translation>Tarife und Vergütung</translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="131"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="80"/>
+        <source>Electricity tariff</source>
+        <translation>Stromtarif</translation>
+    </message>
+    <message>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="136"/>
+        <source>There is no electricity tariff set up yet.</source>
+        <translation>Es ist noch kein Stromtarif angelegt.</translation>
+    </message>
+    <message>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="143"/>
         <source>Add Rate</source>
         <translation>Neuen Tarif hinzufügen</translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="184"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="191"/>
+        <source>Export tariff</source>
+        <translation>Einspeisevergütung</translation>
+    </message>
+    <message>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="252"/>
+        <source>There is no export tariff set up yet.</source>
+        <translation>Es ist noch keine Einspeisevergütung angelegt.</translation>
+    </message>
+    <message>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="294"/>
         <source>Remove thing?</source>
         <translation>&quot;Thing&quot; entfernen?</translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="185"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="295"/>
         <source>Are you sure you want to remove %1 and all associated settings?</source>
         <translation>Bist Du sicher, dass %1 und alle zugehörigen Einstellungen entfernt werden sollen?</translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="67"/>
-        <source>Submitted rate</source>
-        <translation>Eingerichteter Tarif</translation>
-    </message>
-    <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="125"/>
-        <source>There is no rate set up yet.</source>
-        <translation>Es ist noch kein Tarif angelegt.</translation>
-    </message>
-    <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="149"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="163"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="263"/>
         <source>Add</source>
         <translation>Hinzufügen</translation>
     </message>
@@ -5044,95 +5055,6 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
         <location filename="../info/EnergyMonitoringInfo.qml" line="46"/>
         <source>With this release, consumption and production data from your energy system is transmitted to the Consolinno Cloud. This includes, for example, measured values for solar production, grid import, feed-in, and the consumption of connected devices. This data forms the basis for precise energy analysis and enables continuous optimization of the system.</source>
         <translation>Mit dieser Freigabe werden Verbrauchs- und Produktionsdaten Ihres Energiesystems an die Consolinno Cloud übertragen. Dazu gehören beispielsweise Messwerte für Solarproduktion, Netzbezug, Einspeisung sowie den Verbrauch angeschlossener Geräte. Diese Daten bilden die Grundlage für präzise Energieanalysen und ermöglichen eine kontinuierliche Optimierung des Systems.</translation>
-    </message>
-</context>
-<context>
-    <name>EpexDayAheadSetup</name>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="160"/>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="371"/>
-        <source>Reconfigure %1</source>
-        <translation>%1 neu einrichten</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="161"/>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="371"/>
-        <source>Set up %1</source>
-        <translation>%1 einrichten</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="174"/>
-        <source>Reset values to default</source>
-        <translation>Werte auf Standard zurücksetzen</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="393"/>
-        <source>“%1” reconfigured!</source>
-        <translation>„%1“ neu eingerichtet!</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="393"/>
-        <source>“%1” added!</source>
-        <translation>„%1“ hinzugefügt!</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="394"/>
-        <source>Uh oh</source>
-        <translation>Oh oh</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="404"/>
-        <source>All done. You can now start using “%1”.</source>
-        <translation>Sie können „%1“ nun benutzen.</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="405"/>
-        <source>Something went wrong setting up this thing...</source>
-        <translation>Etwas ist schiefgelaufen...</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="437"/>
-        <source>Ok</source>
-        <translation></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="349"/>
-        <source>Incomplete Price Information</source>
-        <translation>Unvollständige Preisangaben</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="350"/>
-        <source>At least one of your values for levies or grid fees is set to 0. As a result, the total price shown will not be complete. Please note that the actual final price may be higher.
-
-Would you like to continue anyway?</source>
-        <translation>Mindestens einer Ihrer Werte für Abgaben oder Netzentgelte ist auf 0 gesetzt. Dadurch wird Ihnen kein vollständiger Gesamtpreis angezeigt. Bitte beachten Sie, dass der tatsächliche Endpreis höher sein kann.
-
-Möchten Sie trotzdem fortfahren?</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="271"/>
-        <source>Parameters</source>
-        <translation>Parameter</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="425"/>
-        <source>Retry</source>
-        <translation>Erneut versuchen</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="247"/>
-        <source>Name</source>
-        <translation>Name</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="259"/>
-        <source>Please change name if necessary</source>
-        <translation>Wenn notwendig, bitte den Namen ändern</translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="190"/>
-        <source>Apply changes</source>
-        <translation>Änderungen übernehmen</translation>
     </message>
 </context>
 <context>
@@ -7548,6 +7470,95 @@ Das bedeutet: Die Preisgrenze entspricht dem aktuellen Durchschnittspreis minus 
         <location filename="../mainviews/UnconfiguredHemsView.qml" line="15"/>
         <source>Start setup</source>
         <translation>Einrichtung starten</translation>
+    </message>
+</context>
+<context>
+    <name>VariableGridFeeThingSetup</name>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="160"/>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="381"/>
+        <source>Reconfigure %1</source>
+        <translation>%1 neu einrichten</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="161"/>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="381"/>
+        <source>Set up %1</source>
+        <translation>%1 einrichten</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="174"/>
+        <source>Reset values to default</source>
+        <translation>Werte auf Standard zurücksetzen</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="190"/>
+        <source>Apply changes</source>
+        <translation>Änderungen übernehmen</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="262"/>
+        <source>Name</source>
+        <translation>Name</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="274"/>
+        <source>Please change name if necessary</source>
+        <translation>Wenn notwendig, bitte den Namen ändern</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="283"/>
+        <source>Parameters</source>
+        <translation>Parameter</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="359"/>
+        <source>Incomplete Price Information</source>
+        <translation>Unvollständige Preisangaben</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="360"/>
+        <source>At least one of your values for levies or grid fees is set to 0. As a result, the total price shown will not be complete. Please note that the actual final price may be higher.
+
+Would you like to continue anyway?</source>
+        <translation>Mindestens einer Ihrer Werte für Abgaben oder Netzentgelte ist auf 0 gesetzt. Dadurch wird Ihnen kein vollständiger Gesamtpreis angezeigt. Bitte beachten Sie, dass der tatsächliche Endpreis höher sein kann.
+
+Möchten Sie trotzdem fortfahren?</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="403"/>
+        <source>“%1” reconfigured!</source>
+        <translation>„%1“ neu eingerichtet!</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="403"/>
+        <source>“%1” added!</source>
+        <translation>„%1“ hinzugefügt!</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="404"/>
+        <source>Uh oh</source>
+        <translation>Uh oh</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="414"/>
+        <source>All done. You can now start using “%1”.</source>
+        <translation>Sie können „%1“ nun benutzen.</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="415"/>
+        <source>Something went wrong setting up this thing...</source>
+        <translation>Etwas ist schiefgelaufen...</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="435"/>
+        <source>Retry</source>
+        <translation>Erneut versuchen</translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="447"/>
+        <source>Ok</source>
+        <translation>Ok</translation>
     </message>
 </context>
 <context>

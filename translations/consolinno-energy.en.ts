@@ -85,7 +85,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/AddNewThings.qml" line="217"/>
+        <location filename="../thingconfiguration/AddNewThings.qml" line="223"/>
         <source>Search</source>
         <translation type="unfinished"></translation>
     </message>
@@ -676,7 +676,7 @@
     </message>
     <message>
         <location filename="../optimization/ChargingConfigView.qml" line="1016"/>
-        <location filename="../optimization/ChargingConfigView.qml" line="2075"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="2076"/>
         <source>Please select a car</source>
         <translation type="unfinished"></translation>
     </message>
@@ -813,17 +813,17 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="1726"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="1727"/>
         <source>No data available</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="2003"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="2004"/>
         <source>No prices available, yet</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="2022"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="2023"/>
         <source>ct/kWh</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1003,12 +1003,12 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="1613"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="1614"/>
         <source>&quot;Charging&quot; price limit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="1614"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="1615"/>
         <source>Deviation from the 48-h average (in %) at which charging takes place. Currently corresponds to %1 ct/kWh.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1623,37 +1623,37 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="687"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="697"/>
         <source>Inverters</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="732"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="742"/>
         <source>Batteries</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="785"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="795"/>
         <source>Heating</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="836"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="846"/>
         <source>Mobility</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="894"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="904"/>
         <source>Home appliances</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="935"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="945"/>
         <source>Other consumers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainviews/CoDashboardView.qml" line="982"/>
+        <location filename="../mainviews/CoDashboardView.qml" line="992"/>
         <source>Unallocated consumption</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4095,16 +4095,6 @@ Use a timeout value greater or equal to 10 ms.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="83"/>
-        <source>Dynamic electricity tariff</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../ConsolinnoSettingsPage.qml" line="84"/>
-        <source>Set up a dynamic electicity tariff for the system to operate with.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../ConsolinnoSettingsPage.qml" line="92"/>
         <source>Grid-supportive control</source>
         <translation type="unfinished"></translation>
@@ -4137,6 +4127,16 @@ Use a timeout value greater or equal to 10 ms.</source>
     <message>
         <location filename="../ConsolinnoSettingsPage.qml" line="56"/>
         <source>Optimize devices and system behavior.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ConsolinnoSettingsPage.qml" line="83"/>
+        <source>Tariffs and export payments</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ConsolinnoSettingsPage.qml" line="84"/>
+        <source>Configure the electricity tariff and export tariff that the system should use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4272,93 +4272,93 @@ Use a timeout value greater or equal to 10 ms.</source>
     </message>
     <message>
         <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="397"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="549"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="618"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="693"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="550"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="619"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="694"/>
         <source>Reconfigure %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="397"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="549"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="618"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="693"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="550"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="619"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="694"/>
         <source>Set up %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="434"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="454"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="445"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="465"/>
         <source>Please change name if necessary</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="459"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="479"/>
         <source>Thing parameters</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="530"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="410"/>
         <source>Reset values to default</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="714"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="715"/>
         <source>“%1” reconfigured!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="714"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="715"/>
         <source>“%1” added!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="723"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="724"/>
         <source>All done. You can now start using “%1”.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="404"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="556"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="423"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="557"/>
         <source>OK</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="574"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="575"/>
         <source>Login required</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="591"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="592"/>
         <source>Username</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="629"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="630"/>
         <source>OAuth is not supported on this platform. Please use this app on a different device to set up this thing.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="715"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="716"/>
         <source>Uh oh</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="723"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="724"/>
         <source>Something went wrong setting up this thing...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="676"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="677"/>
         <source>Retry</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="686"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="687"/>
         <source>Ok</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4912,37 +4912,48 @@ Use a timeout value greater or equal to 10 ms.</source>
 <context>
     <name>DynamicElectricityRate</name>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="41"/>
-        <source>Dynamic electricity tariff</source>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="54"/>
+        <source>Tariff and export payments</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="131"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="80"/>
+        <source>Electricity tariff</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="136"/>
+        <source>There is no electricity tariff set up yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="143"/>
         <source>Add Rate</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="184"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="191"/>
+        <source>Export tariff</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="252"/>
+        <source>There is no export tariff set up yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="294"/>
         <source>Remove thing?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="185"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="295"/>
         <source>Are you sure you want to remove %1 and all associated settings?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="67"/>
-        <source>Submitted rate</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="125"/>
-        <source>There is no rate set up yet.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="149"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="163"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="263"/>
         <source>Add</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5025,93 +5036,6 @@ Use a timeout value greater or equal to 10 ms.</source>
     <message>
         <location filename="../info/EnergyMonitoringInfo.qml" line="46"/>
         <source>With this release, consumption and production data from your energy system is transmitted to the Consolinno Cloud. This includes, for example, measured values for solar production, grid import, feed-in, and the consumption of connected devices. This data forms the basis for precise energy analysis and enables continuous optimization of the system.</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>EpexDayAheadSetup</name>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="160"/>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="371"/>
-        <source>Reconfigure %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="161"/>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="371"/>
-        <source>Set up %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="174"/>
-        <source>Reset values to default</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="393"/>
-        <source>“%1” reconfigured!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="393"/>
-        <source>“%1” added!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="394"/>
-        <source>Uh oh</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="404"/>
-        <source>All done. You can now start using “%1”.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="405"/>
-        <source>Something went wrong setting up this thing...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="437"/>
-        <source>Ok</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="349"/>
-        <source>Incomplete Price Information</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="350"/>
-        <source>At least one of your values for levies or grid fees is set to 0. As a result, the total price shown will not be complete. Please note that the actual final price may be higher.
-
-Would you like to continue anyway?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="271"/>
-        <source>Parameters</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="425"/>
-        <source>Retry</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="247"/>
-        <source>Name</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="259"/>
-        <source>Please change name if necessary</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="190"/>
-        <source>Apply changes</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7523,6 +7447,93 @@ This means: The price limit corresponds to the current average price minus 10 %.
     <message>
         <location filename="../mainviews/UnconfiguredHemsView.qml" line="15"/>
         <source>Start setup</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>VariableGridFeeThingSetup</name>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="160"/>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="381"/>
+        <source>Reconfigure %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="161"/>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="381"/>
+        <source>Set up %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="174"/>
+        <source>Reset values to default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="190"/>
+        <source>Apply changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="262"/>
+        <source>Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="274"/>
+        <source>Please change name if necessary</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="283"/>
+        <source>Parameters</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="359"/>
+        <source>Incomplete Price Information</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="360"/>
+        <source>At least one of your values for levies or grid fees is set to 0. As a result, the total price shown will not be complete. Please note that the actual final price may be higher.
+
+Would you like to continue anyway?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="403"/>
+        <source>“%1” reconfigured!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="403"/>
+        <source>“%1” added!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="404"/>
+        <source>Uh oh</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="414"/>
+        <source>All done. You can now start using “%1”.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="415"/>
+        <source>Something went wrong setting up this thing...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="435"/>
+        <source>Retry</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../thingconfiguration/VariableGridFeeThingSetup.qml" line="447"/>
+        <source>Ok</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
