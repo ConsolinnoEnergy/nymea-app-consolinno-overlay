@@ -1368,6 +1368,10 @@ void HemsManager::initJsonRpcCommunication()
         m_available = true;
         emit availableChanged();
         resetFeatureStatus();
+        if (m_fetchingData) {
+            m_fetchingData = false;
+            emit fetchingDataChanged();
+        }
         return;
     }
 
