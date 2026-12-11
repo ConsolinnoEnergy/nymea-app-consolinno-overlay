@@ -6,7 +6,6 @@ overlay.qrc \
 overlay-config.cmake \
 images/eebus.svg \
 images/leaf.svg \
-images/logo-wide.svg \
 images/relais.svg \
 packaging/android/appicon-legacy.svg \
 packaging/android/appicon.svg \
@@ -82,6 +81,7 @@ terms_of_use_de_DE.html \
 rm -rf styles/light/fonts
 rm -rf styles/dark/fonts
 rm -f LICENSE.DMSans LICENSE.Poppins LICENSE.NotoSans LICENSE.Roboto
+rm -f styles/light/logo-wide-pro.svg styles/dark/logo-wide-pro.svg
 rm -rf packaging/windows/Assets
 rm -f packaging/windows/logo.ico
 rm -f packaging/appimage/Q.HOME-CONTROL.desktop

@@ -119,10 +119,18 @@ void HemsManager::setEngine(Engine *engine)
                    this, &HemsManager::initJsonRpcCommunication);
         disconnect(m_engine->thingManager(), &ThingManager::fetchingDataChanged,
                    this, &HemsManager::onThingManagerFetchingDataChanged);
+        disconnect(m_engine->thingManager()->thingClasses(), &ThingClasses::countChanged,
+                   this, &HemsManager::updateProRestrictedThingClassIds);
+    }
+
+    if (m_fetchingData) {
+        m_fetchingData = false;
+        emit fetchingDataChanged();
     }
 
     m_engine = engine;
     emit engineChanged();
+    resetFeatureStatus();
 
     if (m_engine) {
         // React to disconnection so we can reset state when the connection drops.
@@ -133,6 +141,8 @@ void HemsManager::setEngine(Engine *engine)
         // the "Lade Daten" screen to stay visible for an unnecessarily long time.
         connect(m_engine->thingManager(), &ThingManager::fetchingDataChanged,
                 this, &HemsManager::onThingManagerFetchingDataChanged);
+        connect(m_engine->thingManager()->thingClasses(), &ThingClasses::countChanged,
+                this, &HemsManager::updateProRestrictedThingClassIds);
         initJsonRpcCommunication();
     }
 }
@@ -833,6 +843,9 @@ void HemsManager::notificationReceived(const QVariantMap &data)
         m_devConfigPvSurplus->setPidKi(configMap.value("pidKi", 0.0).toDouble());
         m_devConfigPvSurplus->setPidKd(configMap.value("pidKd", 0.0).toDouble());
         m_devConfigPvSurplus->setPidSetpoint(configMap.value("pidSetpoint", 0.0).toDouble());
+    } else if (notification == "Hems.FeatureStatusChanged") {
+        qCDebug(dcHems()) << "Feature Status changed";
+        updateFeatureStatus(params);
     }
 
 
@@ -891,6 +904,12 @@ void HemsManager::getRemoteConnectionEnabledResponse(int commandId, const QVaria
         m_remoteConnectionEnabled = enabled;
         emit remoteConnectionEnabledChanged(m_remoteConnectionEnabled);
     }
+}
+
+void HemsManager::getFeatureStatusResponse(int commandId, const QVariantMap &data)
+{
+    Q_UNUSED(commandId);
+    updateFeatureStatus(data);
 }
 
 void HemsManager::getHeatingConfigurationsResponse(int commandId, const QVariantMap &data)
@@ -1165,6 +1184,30 @@ WhiteGoodConfigurations *HemsManager::whiteGoodConfigurations() const
     return m_whiteGoodConfigurations;
 }
 
+bool HemsManager::proFeaturesAvailable() const
+{
+    return m_proFeaturesAvailable;
+}
+
+QList<QUuid> HemsManager::proRestrictedThingClassIds() const
+{
+    return m_proRestrictedThingClassIds;
+}
+
+bool HemsManager::canSetUpThingClass(ThingClass *thingClass) const
+{
+    if (!thingClass) {
+        return false;
+    }
+    const QStringList interfaces = thingClass->interfaces();
+    if (m_featureStatusKnown &&
+        !m_proFeaturesAvailable &&
+        (interfaces.contains("fullymanagedbattery") || interfaces.contains("schedule"))) {
+        return false;
+    }
+    return true;
+}
+
 int HemsManager::setDevConfigPvSurplus(const QVariantMap &data)
 {
     QVariantMap config;
@@ -1303,12 +1346,22 @@ void HemsManager::initJsonRpcCommunication()
     if (!m_engine->jsonRpcClient()->connected()) {
         qCDebug(dcHems()) << "JsonRpcClient not ready yet";
         m_engine->jsonRpcClient()->unregisterNotificationHandler(this);
+        resetFeatureStatus();
+        if (m_fetchingData) {
+            m_fetchingData = false;
+            emit fetchingDataChanged();
+        }
         return;
     }
     if (!m_engine->jsonRpcClient()->experiences().contains("Hems")) {
         qCWarning(dcHems()) << "Hems experience not available on core system.";
         m_available = true;
         emit availableChanged();
+        resetFeatureStatus();
+        if (m_fetchingData) {
+            m_fetchingData = false;
+            emit fetchingDataChanged();
+        }
         return;
     }
 
@@ -1336,6 +1389,10 @@ void HemsManager::initJsonRpcCommunication()
     m_engine->jsonRpcClient()->registerNotificationHandler(this, "Hems", "notificationReceived");
 
     // Fetch initial data
+    m_engine->jsonRpcClient()->sendCommand("Hems.GetFeatureStatus",
+                                           QVariantMap(),
+                                           this,
+                                           "getFeatureStatusResponse");
     m_engine->jsonRpcClient()->sendCommand("Hems.GetUserConfigurations",
                                            QVariantMap(),
                                            this,
@@ -1835,6 +1892,68 @@ void HemsManager::updateAvailableUsecases(const QStringList &useCasesList)
     if (m_availableUseCases != availableUseCases) {
         m_availableUseCases = availableUseCases;
         emit availableUseCasesChanged(m_availableUseCases);
+    }
+}
+
+void HemsManager::resetFeatureStatus()
+{
+    setFeatureStatus(false, false);
+}
+
+void HemsManager::updateFeatureStatus(const QVariantMap &data)
+{
+    qCDebug(dcHems()) << "Received feature status" << data;
+
+    // Check if response is valid
+    if (!data.contains("active") ||
+        !data.contains("subscriptionType") ||
+        data.value("active").metaType().id() != QMetaType::Bool ||
+        data.value("subscriptionType").metaType().id() != QMetaType::QString) {
+        qCWarning(dcHems()) << "Invalid feature status response:" << data;
+        resetFeatureStatus();
+        return;
+    }
+
+    if (data.contains("error") &&
+        data.value("error").metaType().id() == QMetaType::QString) {
+        const auto errorString = data.value("error").toString();
+        if (!errorString.isEmpty()) {
+            qCWarning(dcHems()) << "Feature status error:" << errorString;
+        }
+    }
+
+    const auto active = data.value("active").toBool();
+    const auto subscriptionType = data.value("subscriptionType").toString();
+    setFeatureStatus(true, active && subscriptionType == "PRO");
+}
+
+void HemsManager::setFeatureStatus(bool known, bool pro)
+{
+    qCInfo(dcHems()) << "Setting feature status. known:" << known << "pro:" << pro;
+    if (m_featureStatusKnown == known &&
+        m_proFeaturesAvailable == pro) {
+        return;
+    }
+    m_featureStatusKnown = known;
+    m_proFeaturesAvailable = pro;
+    emit proFeaturesAvailableChanged(m_proFeaturesAvailable);
+    updateProRestrictedThingClassIds();
+}
+
+void HemsManager::updateProRestrictedThingClassIds()
+{
+    auto ids = QList<QUuid>{};
+    if (m_engine && m_featureStatusKnown && !m_proFeaturesAvailable) {
+        const auto thingClasses = m_engine->thingManager()->thingClasses()->thingClasses();
+        for (const auto &thingClass : thingClasses) {
+            if (!canSetUpThingClass(thingClass)) {
+                ids.append(thingClass->id());
+            }
+        }
+    }
+    if (m_proRestrictedThingClassIds != ids) {
+        m_proRestrictedThingClassIds = ids;
+        emit proRestrictedThingClassIdsChanged();
     }
 }
 
