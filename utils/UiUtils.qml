@@ -236,7 +236,9 @@ Item {
         case "energymeter":
             return Qt.resolvedUrl("qrc:/icons/electric_meter.svg")
         case "dynamicelectricitypricing":
-            return Qt.resolvedUrl("qrc:/icons/electric_bolt.svg")
+            return Qt.resolvedUrl("qrc:/icons/euro.svg")
+        case "feedintariff":
+            return Qt.resolvedUrl("qrc:/icons/euro.svg")
         case "heating":
             return Qt.resolvedUrl("qrc:/icons/thermostat/heating.svg")
         case "cooling":
