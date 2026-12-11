@@ -52,8 +52,8 @@ Page {
     property bool busy: busyOverlay.shown
     enabled: !busy
     property Component navbarControls: internalPageStack.currentItem
-        && "navbarControls" in internalPageStack.currentItem
-        ? internalPageStack.currentItem.navbarControls : null
+                                       && "navbarControls" in internalPageStack.currentItem
+                                       ? internalPageStack.currentItem.navbarControls : null
 
     QtObject {
         id: d
@@ -194,9 +194,21 @@ Page {
                             var leviesIsZero = false;
                             var variableGridFees = false;
                             var gridFeesIsZero = false;
-                            let leviesParamId = "{6f7b072a-bf09-46e2-87ee-3b887d6cc843}";
-                            let gridFeesParamId = "{9d80154a-4205-47cb-a69f-d151a836639b}";
-                            let variableGridFeesParamId = "{c39d158c-d9a4-40f2-8d6d-746eca80f9ec}";
+                            let leviesParamId = root.thingClass.paramTypes.findByName("addedLevies").id.toString();
+                            let gridFeesParamId = root.thingClass.paramTypes.findByName("addedGridFee").id.toString();
+                            let variableGridFeesParamId = root.thingClass.paramTypes.findByName("variableGridFeesToggle").id.toString();
+                            if (!leviesParamId) {
+                                console.warn("Unable to get parameter ID for addedLevies parameter!");
+                                return;
+                            }
+                            if (!gridFeesParamId) {
+                                console.warn("Unable to get parameter ID for addedGridFee parameter!");
+                                return;
+                            }
+                            if (!variableGridFeesParamId) {
+                                console.warn("Unable to get parameter ID for variableGridFeesToggle parameter!");
+                                return;
+                            }
                             for (var i = 0; i < paramRepeater.count; i++) {
                                 var param = {};
                                 var paramType = paramRepeater.itemAt(i).paramType;
@@ -238,104 +250,102 @@ Page {
                 property bool variableGridFees: false
             }
 
-            CoFrostyCard {
-                id: nameGroup
+            ColumnLayout {
+                id: layout
                 Layout.fillWidth: true
-                Layout.leftMargin: Style.margins
-                Layout.rightMargin: Style.margins
-                Layout.topMargin: Style.margins
-                headerText: qsTr("Name")
-                contentTopMargin: Style.smallMargins
-                visible: root.thing ? false : true
+                Layout.margins: Style.margins
+                spacing: Style.margins
 
-                ColumnLayout {
-                    anchors.left: parent.left
-                    anchors.right: parent.right
-                    spacing: 0
+                CoFrostyCard {
+                    id: nameGroup
+                    Layout.fillWidth: true
+                    headerText: qsTr("Name")
+                    contentTopMargin: Style.smallMargins
+                    visible: root.thing ? false : true
 
-                    CoInputField {
-                        id: nameTextField
-                        text: root.thingClass.displayName
-                        labelText: qsTr("Please change name if necessary")
-                        Layout.fillWidth: true
+                    ColumnLayout {
+                        anchors.left: parent.left
+                        anchors.right: parent.right
+                        spacing: 0
+
+                        CoInputField {
+                            id: nameTextField
+                            text: root.thingClass.displayName
+                            labelText: qsTr("Please change name if necessary")
+                            Layout.fillWidth: true
+                        }
                     }
                 }
-            }
 
-            CoFrostyCard {
-                id: parametersGroup
-                Layout.fillWidth: true
-                Layout.leftMargin: Style.margins
-                Layout.rightMargin: Style.margins
-                Layout.topMargin: nameGroup.visible ? 0 : Style.margins
-                headerText: qsTr("Parameters")
-                contentTopMargin: Style.smallMargins
-                visible: paramRepeater.count > 0
+                CoFrostyCard {
+                    id: parametersGroup
+                    Layout.fillWidth: true
+                    headerText: qsTr("Parameters")
+                    contentTopMargin: Style.smallMargins
+                    visible: paramRepeater.count > 0
 
-                ColumnLayout {
-                    anchors.left: parent.left
-                    anchors.right: parent.right
-                    spacing: 0
+                    ColumnLayout {
+                        anchors.left: parent.left
+                        anchors.right: parent.right
+                        spacing: 0
 
-                    Repeater {
-                        id: paramRepeater
+                        Repeater {
+                            id: paramRepeater
 
-                        property bool dirty: false
-                        function checkDirty() {
-                            for (var i = 0; i < paramRepeater.count; i++) {
-                                if (paramRepeater.itemAt(i) && paramRepeater.itemAt(i).visible && paramRepeater.itemAt(i).dirty) { dirty = true; return; }
-                            }
-                            dirty = false;
-                        }
-
-                        Component.onCompleted: {
-                            if (root.thing) {
-                                var param = root.thing.params.getParam("c39d158c-d9a4-40f2-8d6d-746eca80f9ec");
-                                if (param) {
-                                    paramd.variableGridFees = param.value;
+                            property bool dirty: false
+                            function checkDirty() {
+                                for (var i = 0; i < paramRepeater.count; i++) {
+                                    if (paramRepeater.itemAt(i) && paramRepeater.itemAt(i).visible && paramRepeater.itemAt(i).dirty) { dirty = true; return; }
                                 }
-                            } else {
-                                var paramType = root.thingClass.paramTypes.getParamType("c39d158c-d9a4-40f2-8d6d-746eca80f9ec");
-                                if (paramType) {
-                                    paramd.variableGridFees = paramType.defaultValue;
-                                }
-                            }
-                        }
-
-                        model: root.thingClass.paramTypes
-                        delegate: CoParamDelegate {
-                            Layout.fillWidth: true
-                            enabled: !model.readOnly
-                            paramType: root.thingClass.paramTypes.get(index)
-                            visible: {
-                                if (paramType.id.toString() === "{f4b1b3b2-4c1c-4b1a-8f1a-9c2b2a1a1b1b}") {
-                                    // "Grid operator" parameter
-                                    return paramd.variableGridFees;
-                                } else if (paramType.id.toString() === "{9d80154a-4205-47cb-a69f-d151a836639b}") {
-                                    // "Added grid fee" parameter
-                                    return !paramd.variableGridFees;
-                                } else {
-                                    return true;
-                                }
+                                dirty = false;
                             }
 
-                            onValueChanged: {
-                                if (paramType.id.toString() === "{c39d158c-d9a4-40f2-8d6d-746eca80f9ec}") {
-                                    // "Variable grid fees" parameter
-                                    paramd.variableGridFees = value;
-                                }
-                            }
-                            onDirtyChanged: paramRepeater.checkDirty()
-                            onVisibleChanged: paramRepeater.checkDirty()
-
-                            value: {
-                                // Show current param value when reconfiguring a thing and default value
-                                // when setting up a new thing.
+                            Component.onCompleted: {
                                 if (root.thing) {
-                                    var param = root.thing.params.getParam(paramType.id);
-                                    return param.value;
+                                    const param = root.thing.paramByName("variableGridFeesToggle");
+                                    if (param) {
+                                        paramd.variableGridFees = param.value;
+                                    }
                                 } else {
-                                    return root.thingClass.paramTypes.get(index).defaultValue;
+                                    const paramType = root.thingClass.paramTypes.findByName("variableGridFeesToggle");
+                                    if (paramType) {
+                                        paramd.variableGridFees = paramType.defaultValue;
+                                    }
+                                }
+                            }
+
+                            model: root.thingClass.paramTypes
+                            delegate: CoParamDelegate {
+                                Layout.fillWidth: true
+                                enabled: !model.readOnly
+                                paramType: root.thingClass.paramTypes.get(index)
+                                visible: {
+                                    if (paramType.name === "gridOperator") {
+                                        return paramd.variableGridFees;
+                                    } else if (paramType.name === "addedGridFee") {
+                                        return !paramd.variableGridFees;
+                                    } else {
+                                        return true;
+                                    }
+                                }
+
+                                onValueChanged: {
+                                    if (paramType.name === "variableGridFeesToggle") {
+                                        paramd.variableGridFees = value;
+                                    }
+                                }
+                                onDirtyChanged: paramRepeater.checkDirty()
+                                onVisibleChanged: paramRepeater.checkDirty()
+
+                                value: {
+                                    // Show current param value when reconfiguring a thing and default value
+                                    // when setting up a new thing.
+                                    if (root.thing) {
+                                        var param = root.thing.params.getParam(paramType.id);
+                                        return param.value;
+                                    } else {
+                                        return root.thingClass.paramTypes.get(index).defaultValue;
+                                    }
                                 }
                             }
                         }
@@ -348,7 +358,7 @@ Page {
                 NymeaDialog {
                     title: qsTr("Incomplete Price Information")
                     text: qsTr(
-"At least one of your values for levies or grid fees is set to 0. \
+                              "At least one of your values for levies or grid fees is set to 0. \
 As a result, the total price shown will not be complete. \
 Please note that the actual final price may be higher.\
 \n\nWould you like to continue anyway?"

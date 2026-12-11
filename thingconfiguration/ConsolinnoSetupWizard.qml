@@ -399,25 +399,45 @@ Page {
 
             Component {
                 id: paramsControls
-                CoNavbarButton {
-                    Layout.fillWidth: true
-                    text: qsTr("OK")
-                    enabled: !root.thing || paramRepeater.dirty
-                    onClicked: {
-                        var params = []
-                        for (var i = 0; i < paramRepeater.count; i++) {
-                            var param = {}
-                            var paramType = paramRepeater.itemAt(i).paramType
-                            if (!paramType.readOnly) {
-                                param.paramTypeId = paramType.id
-                                param.value = paramRepeater.itemAt(i).value
-                                print("adding param", param.paramTypeId, param.value)
-                                params.push(param)
+
+                ColumnLayout {
+                    spacing: Style.smallMargins
+
+                    Button {
+                        visible: root.thing ? true : false
+                        Layout.alignment: Qt.AlignCenter
+                        flat: true
+                        text: qsTr("Reset values to default")
+                        onClicked: {
+                            var model = paramRepeater.model
+                            paramRepeater.model = []
+                            paramRepeater.model = model
+                            for (var i = 0; i < paramRepeater.count; i++) {
+                                paramRepeater.itemAt(i).value = paramRepeater.itemAt(i).paramType.defaultValue
                             }
                         }
-                        d.params = params
-                        d.name = nameTextField.text
-                        d.pairThing();
+                    }
+
+                    CoNavbarButton {
+                        Layout.fillWidth: true
+                        text: qsTr("OK")
+                        enabled: !root.thing || paramRepeater.dirty
+                        onClicked: {
+                            var params = []
+                            for (var i = 0; i < paramRepeater.count; i++) {
+                                var param = {}
+                                var paramType = paramRepeater.itemAt(i).paramType
+                                if (!paramType.readOnly) {
+                                    param.paramTypeId = paramType.id
+                                    param.value = paramRepeater.itemAt(i).value
+                                    print("adding param", param.paramTypeId, param.value)
+                                    params.push(param)
+                                }
+                            }
+                            d.params = params
+                            d.name = nameTextField.text
+                            d.pairThing();
+                        }
                     }
                 }
             }
@@ -519,25 +539,6 @@ Page {
                     }
                 }
             }
-
-            Button {
-                visible: root.thing ? true : false
-                Layout.alignment: Qt.AlignHCenter
-                Layout.leftMargin: Style.margins
-                Layout.rightMargin: Style.margins
-                Layout.topMargin: Style.bigMargins
-                flat: true
-                text: qsTr("Reset values to default")
-                onClicked: {
-                    var model = paramRepeater.model
-                    paramRepeater.model = []
-                    paramRepeater.model = model
-                    for (var i = 0; i < paramRepeater.count; i++) {
-                        paramRepeater.itemAt(i).value = paramRepeater.itemAt(i).paramType.defaultValue
-                    }
-                }
-            }
-
         }
     }
 

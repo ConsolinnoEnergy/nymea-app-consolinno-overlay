@@ -29,4 +29,9 @@ Item {
         if (!connectedState) { return true; }
         return connectedState.value === true;
     }
+
+    function needsVariableGridFeeThingSetup(thingClass) {
+        return thingClass.id.toString() === "{678dd2a6-b162-4bfb-98cc-47f225f9008c}" ||
+                thingClass.id.toString() === "{55a02e3d-73cd-4e64-a4d3-9690a107a858}";
+    }
 }

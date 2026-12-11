@@ -67,13 +67,13 @@ SettingsPageBase {
         }
     }
 
-    readonly property bool isEpexDayAheadThing: root.thing.thingClassId.toString() === "{678dd2a6-b162-4bfb-98cc-47f225f9008c}"
+    readonly property bool thingHasVariableGridFeesToggle: ThingUtils.needsVariableGridFeeThingSetup(root.thing.thingClass)
 
     QtObject {
         id: epexState
         property bool variableGridFees: {
-            if (!root.isEpexDayAheadThing) return false;
-            var param = root.thing.params.getParam("c39d158c-d9a4-40f2-8d6d-746eca80f9ec");
+            if (!root.thingHasVariableGridFeesToggle) return false;
+            const param = root.thing.paramByName("variableGridFeesToggle");
             return param ? param.value : false;
         }
     }
@@ -118,9 +118,9 @@ SettingsPageBase {
         }
 
         function reconfigureThing() {
-            var isEpexDayAheadThing =
-                    root.thing.thingClassId.toString() === "{678dd2a6-b162-4bfb-98cc-47f225f9008c}";
-            var pageUrl = isEpexDayAheadThing ? "EpexDayAheadSetup.qml" : "ConsolinnoSetupWizard.qml";
+            const pageUrl = ThingUtils.needsVariableGridFeeThingSetup(root.thing.thingClass) ?
+                              "VariableGridFeeThingSetup.qml" :
+                              "ConsolinnoSetupWizard.qml";
             var configPage = pageStack.push(Qt.resolvedUrl(pageUrl), {thing: root.thing})
             configPage.done.connect(function() {pageStack.pop(root)})
             configPage.aborted.connect(function() {pageStack.pop(root)})
@@ -255,12 +255,12 @@ SettingsPageBase {
                         param: root.thing.params.get(index)
                         writable: false
                         visible: {
-                            if (!root.isEpexDayAheadThing) return true;
+                            if (!root.thingHasVariableGridFeesToggle) return true;
                             var paramId = model.id.toString();
-                            if (paramId === "{f4b1b3b2-4c1c-4b1a-8f1a-9c2b2a1a1b1b}") {
+                            if (paramId === root.thing.paramByName("gridOperator").paramTypeId.toString()) {
                                 // "Grid operator" parameter - show when variable grid fees enabled
                                 return epexState.variableGridFees;
-                            } else if (paramId === "{9d80154a-4205-47cb-a69f-d151a836639b}") {
+                            } else if (paramId === root.thing.paramByName("addedGridFee").paramTypeId.toString()) {
                                 // "Added grid fee" parameter - show when variable grid fees disabled
                                 return !epexState.variableGridFees;
                             }
