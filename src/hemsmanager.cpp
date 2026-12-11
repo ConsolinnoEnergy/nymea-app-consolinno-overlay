@@ -120,10 +120,9 @@ void HemsManager::setEngine(Engine *engine)
         disconnect(m_engine->thingManager(), &ThingManager::fetchingDataChanged,
                    this, &HemsManager::onThingManagerFetchingDataChanged);
         disconnect(m_engine->thingManager()->thingClasses(), &ThingClasses::countChanged,
-                   this, &HemsManager::proRestrictedThingClassIdsChanged);
+                   this, &HemsManager::updateProRestrictedThingClassIds);
     }
 
-    resetFeatureStatus();
     if (m_fetchingData) {
         m_fetchingData = false;
         emit fetchingDataChanged();
@@ -131,7 +130,7 @@ void HemsManager::setEngine(Engine *engine)
 
     m_engine = engine;
     emit engineChanged();
-    emit proRestrictedThingClassIdsChanged();
+    resetFeatureStatus();
 
     if (m_engine) {
         // React to disconnection so we can reset state when the connection drops.
@@ -143,7 +142,7 @@ void HemsManager::setEngine(Engine *engine)
         connect(m_engine->thingManager(), &ThingManager::fetchingDataChanged,
                 this, &HemsManager::onThingManagerFetchingDataChanged);
         connect(m_engine->thingManager()->thingClasses(), &ThingClasses::countChanged,
-                this, &HemsManager::proRestrictedThingClassIdsChanged);
+                this, &HemsManager::updateProRestrictedThingClassIds);
         initJsonRpcCommunication();
     }
 }
@@ -1192,16 +1191,7 @@ bool HemsManager::proFeaturesAvailable() const
 
 QList<QUuid> HemsManager::proRestrictedThingClassIds() const
 {
-    auto ids = QList<QUuid>{};
-    if (m_engine && m_featureStatusKnown && !m_proFeaturesAvailable) {
-        const auto thingClasses = m_engine->thingManager()->thingClasses()->thingClasses();
-        for (const auto &thingClass : thingClasses) {
-            if (!canSetUpThingClass(thingClass)) {
-                ids.append(thingClass->id());
-            }
-        }
-    }
-    return ids;
+    return m_proRestrictedThingClassIds;
 }
 
 bool HemsManager::canSetUpThingClass(ThingClass *thingClass) const
@@ -1947,7 +1937,24 @@ void HemsManager::setFeatureStatus(bool known, bool pro)
     m_featureStatusKnown = known;
     m_proFeaturesAvailable = pro;
     emit proFeaturesAvailableChanged(m_proFeaturesAvailable);
-    emit proRestrictedThingClassIdsChanged();
+    updateProRestrictedThingClassIds();
+}
+
+void HemsManager::updateProRestrictedThingClassIds()
+{
+    auto ids = QList<QUuid>{};
+    if (m_engine && m_featureStatusKnown && !m_proFeaturesAvailable) {
+        const auto thingClasses = m_engine->thingManager()->thingClasses()->thingClasses();
+        for (const auto &thingClass : thingClasses) {
+            if (!canSetUpThingClass(thingClass)) {
+                ids.append(thingClass->id());
+            }
+        }
+    }
+    if (m_proRestrictedThingClassIds != ids) {
+        m_proRestrictedThingClassIds = ids;
+        emit proRestrictedThingClassIdsChanged();
+    }
 }
 
 void HemsManager::onThingManagerFetchingDataChanged()

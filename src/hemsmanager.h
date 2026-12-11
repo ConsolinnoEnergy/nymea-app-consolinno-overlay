@@ -261,6 +261,7 @@ private:
     WhiteGoodConfigurations *m_whiteGoodConfigurations = nullptr;
     bool m_proFeaturesAvailable = false;
     bool m_featureStatusKnown = false;
+    QList<QUuid> m_proRestrictedThingClassIds;
 
     void initJsonRpcCommunication();
     void onThingManagerFetchingDataChanged();
@@ -284,6 +285,7 @@ private:
     void resetFeatureStatus();
     void updateFeatureStatus(const QVariantMap &data);
     void setFeatureStatus(bool known, bool pro);
+    void updateProRestrictedThingClassIds();
 };
 
 Q_DECLARE_OPERATORS_FOR_FLAGS(HemsManager::HemsUseCases)
