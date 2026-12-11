@@ -80,12 +80,12 @@
 <context>
     <name>AddNewThings</name>
     <message>
-        <location filename="../thingconfiguration/AddNewThings.qml" line="42"/>
+        <location filename="../thingconfiguration/AddNewThings.qml" line="49"/>
         <source>Set up new device</source>
         <translation>Gerät hinzufügen</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/AddNewThings.qml" line="206"/>
+        <location filename="../thingconfiguration/AddNewThings.qml" line="217"/>
         <source>Search</source>
         <translation>Suche</translation>
     </message>
@@ -1377,10 +1377,6 @@
         <translation>Einige der in diesem Produkt verwendeten Komponenten unterliegen Lizenzen wie der GPL und der LGPL, die uns verpflichten, den entsprechenden Quellcode zur Verfügung zu stellen. Wir bieten an, den Quellcode dieser Softwarebestandteile auf einem Datenträger (CD-ROM, DVD oder USB-Stick) zu erhalten, wenn innerhalb von drei Jahren nach der Auslieferung des Produkts an den Kunden oder solange, wie wir Ersatzteile oder Support für das Produkt anbieten, eine Anfrage an unsere Kundenbetreuung an folgende Adresse gestellt wird:</translation>
     </message>
     <message>
-        <source>Licensed under the terms of the GNU General Public License, version 3.</source>
-        <translation type="vanished">Lizensiert unter den Bedingungen der GNU General Public License, Version 3.</translation>
-    </message>
-    <message>
         <location filename="../components/CoAboutPage.qml" line="252"/>
         <source>Licensed under the terms of the GNU General Public License, version 3. Please visit the GitHub page for source code and build instructions.</source>
         <translation>Lizensiert unter den Bedingungen der GNU General Public License, Version 3. Bitte besuche die GitHub-Seiten für mehr Informationen zum Quellcode und Kompilier-Anleitungen.</translation>
@@ -1460,10 +1456,6 @@
         <location filename="../components/CoAboutPage.qml" line="340"/>
         <source>Source code availability</source>
         <translation>Verfügbarkeit des Quelltexts</translation>
-    </message>
-    <message>
-        <source>Anyone can obtain the source code of these software components from us on a data carrier (CD-ROM, DVD or USB stick) if a request is made to our customer service department at the following address within three years after delivery of the product to the customer or as long as we offer spare parts or support for the product:</source>
-        <translation type="vanished">Jeder kann den Quellcode dieser Softwarebestandteile von uns auf einem Datenträger (CD-ROM, DVD oder USB-Stick) erhalten, wenn innerhalb von drei Jahren nach der Auslieferung des Produkts an den Kunden oder solange, wie wir Ersatzteile oder Support für das Produkt anbieten, eine Anfrage an unsere Kundenbetreuung an folgende Adresse gestellt wird:</translation>
     </message>
     <message>
         <location filename="../components/CoAboutPage.qml" line="357"/>
@@ -2104,7 +2096,7 @@ Ihr %3 Team</translation>
 <context>
     <name>ConEMSState</name>
     <message>
-        <location filename="../thingconfiguration/ConEMSState.qml" line="61"/>
+        <location filename="../thingconfiguration/ConEMSState.qml" line="60"/>
         <source>ConEMS State</source>
         <translation>ConEMS Status</translation>
     </message>
@@ -4239,146 +4231,146 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
 <context>
     <name>ConsolinnoSetupWizard</name>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="233"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="256"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="303"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="237"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="260"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="307"/>
         <source>Discover %1</source>
         <translation>%1 einrichten</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="264"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="268"/>
         <source>Discovery options</source>
         <translation>Suchparameter</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="240"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="244"/>
         <source>Next</source>
         <translation>Weiter</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="307"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="311"/>
         <source>Add thing manually</source>
         <translation>Thing manuell hinzufügen</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="353"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="357"/>
         <source>Searching for things...</source>
         <translation>Suche Geräte...</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="360"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="364"/>
         <source>Too bad...</source>
         <translation>Schade!</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="367"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="371"/>
         <source>No things of this kind could be found...</source>
         <translation>Keine &quot;Things&quot; von diesem Typ gefunden...</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="378"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="382"/>
         <source>Make sure your things are set up and connected, try searching again or go back and pick a different kind of thing.</source>
         <translation>Stellen Sie sicher, dass Ihr &quot;Thing&quot; eingerichtet und verbunden ist, versuchen Sie dann erneut zu suchen oder wählen Sie einen anderen Typ von &quot;Things&quot;.</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="297"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="301"/>
         <source>Search again</source>
         <translation>Erneut suchen</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="393"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="545"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="614"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="689"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="397"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="549"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="618"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="693"/>
         <source>Reconfigure %1</source>
         <translation>Konfiguriere %1</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="393"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="545"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="614"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="689"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="397"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="549"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="618"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="693"/>
         <source>Set up %1</source>
         <translation>%1 einrichten</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="430"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="434"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="441"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="445"/>
         <source>Please change name if necessary</source>
         <translation>Wenn notwendig, bitte den Namen ändern</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="455"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="459"/>
         <source>Thing parameters</source>
         <translation>Geräteparameter</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="526"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="530"/>
         <source>Reset values to default</source>
         <translation>Werte auf Standard zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="710"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="714"/>
         <source>“%1” reconfigured!</source>
         <translation>„%1“ neu eingerichtet!</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="710"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="714"/>
         <source>“%1” added!</source>
         <translation>„%1“ hinzugefügt!</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="719"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="723"/>
         <source>All done. You can now start using “%1”.</source>
         <translation>Sie können „%1“ nun benutzen.</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="400"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="552"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="404"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="556"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="570"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="574"/>
         <source>Login required</source>
         <translation>Anmeldung erforderlich</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="587"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="591"/>
         <source>Username</source>
         <translation>Benutzername</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="625"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="629"/>
         <source>OAuth is not supported on this platform. Please use this app on a different device to set up this thing.</source>
         <translation>OAuth wird auf diesem System nicht unterstützt. Bitte benutze diese App auf einem anderen Gerät um dieses &quot;Thing&quot; einzurichten.</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="711"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="715"/>
         <source>Uh oh</source>
         <translation>Uh oh</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="719"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="723"/>
         <source>Something went wrong setting up this thing...</source>
         <translation>Etwas ist schiefgelaufen...</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="672"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="676"/>
         <source>Retry</source>
         <translation>Erneut versuchen</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="682"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="686"/>
         <source>Ok</source>
         <translation>Ok</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="320"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="324"/>
         <source>The following devices were found:</source>
         <translation>Folgende Geräte wurden gefunden:</translation>
     </message>
@@ -4938,12 +4930,12 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
         <translation>Neuen Tarif hinzufügen</translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="179"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="184"/>
         <source>Remove thing?</source>
         <translation>&quot;Thing&quot; entfernen?</translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="180"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="185"/>
         <source>Are you sure you want to remove %1 and all associated settings?</source>
         <translation>Bist Du sicher, dass %1 und alle zugehörigen Einstellungen entfernt werden sollen?</translation>
     </message>
@@ -4958,7 +4950,7 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
         <translation>Es ist noch kein Tarif angelegt.</translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="148"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="149"/>
         <source>Add</source>
         <translation>Hinzufügen</translation>
     </message>
@@ -5047,59 +5039,59 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
 <context>
     <name>EpexDayAheadSetup</name>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="156"/>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="367"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="160"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="371"/>
         <source>Reconfigure %1</source>
         <translation>%1 neu einrichten</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="157"/>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="367"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="161"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="371"/>
         <source>Set up %1</source>
         <translation>%1 einrichten</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="170"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="174"/>
         <source>Reset values to default</source>
         <translation>Werte auf Standard zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="389"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="393"/>
         <source>“%1” reconfigured!</source>
         <translation>„%1“ neu eingerichtet!</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="389"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="393"/>
         <source>“%1” added!</source>
         <translation>„%1“ hinzugefügt!</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="390"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="394"/>
         <source>Uh oh</source>
         <translation>Oh oh</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="400"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="404"/>
         <source>All done. You can now start using “%1”.</source>
         <translation>Sie können „%1“ nun benutzen.</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="401"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="405"/>
         <source>Something went wrong setting up this thing...</source>
         <translation>Etwas ist schiefgelaufen...</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="433"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="437"/>
         <source>Ok</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="345"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="349"/>
         <source>Incomplete Price Information</source>
         <translation>Unvollständige Preisangaben</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="346"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="350"/>
         <source>At least one of your values for levies or grid fees is set to 0. As a result, the total price shown will not be complete. Please note that the actual final price may be higher.
 
 Would you like to continue anyway?</source>
@@ -5108,27 +5100,27 @@ Would you like to continue anyway?</source>
 Möchten Sie trotzdem fortfahren?</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="267"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="271"/>
         <source>Parameters</source>
         <translation>Parameter</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="421"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="425"/>
         <source>Retry</source>
         <translation>Erneut versuchen</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="243"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="247"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="255"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="259"/>
         <source>Please change name if necessary</source>
         <translation>Wenn notwendig, bitte den Namen ändern</translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="186"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="190"/>
         <source>Apply changes</source>
         <translation>Änderungen übernehmen</translation>
     </message>
@@ -6648,7 +6640,7 @@ Die Preisgrenze ist solange gültig, auch nach ab und wieder anstecken, bis eine
     <name>SetupEEBUSWizard</name>
     <message>
         <location filename="../wizards/SetupEEBUSWizard.qml" line="64"/>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="725"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="732"/>
         <source>EEBUS Devices</source>
         <translation>EEBUS-Geräte</translation>
     </message>
@@ -6736,32 +6728,37 @@ Die Preisgrenze ist solange gültig, auch nach ab und wieder anstecken, bis eine
         <location filename="../wizards/SetupEEBUSWizard.qml" line="340"/>
         <location filename="../wizards/SetupEEBUSWizard.qml" line="449"/>
         <location filename="../wizards/SetupEEBUSWizard.qml" line="491"/>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="710"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="717"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="644"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="538"/>
+        <source>Setup requires the Pro feature.</source>
+        <translation>Für die Einrichtung des Geräts wird das Pro Feature benötigt.</translation>
+    </message>
+    <message>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="651"/>
         <source>The EEBUS device has been successfully set up:</source>
         <translation>Das folgende EEBUS-Gerät wurde erfolgreich eingerichtet:</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="740"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="747"/>
         <source>An error occurred while setting up the EEBUS device. Please try again.</source>
         <translation>Beim Einrichten des EEBUS-Geräts ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="548"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="555"/>
         <source>At the moment, %1 can only control one heat pump. Support for multiple heat pumps is planned for future releases. The device will be removed again.</source>
         <translation>Derzeit kann %1 nur eine Wärmepumpe steuern. Die Unterstützung für mehrere Wärmepumpen ist für zukünftige Versionen geplant. Das Gerät wird wieder entfernt.</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="542"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="549"/>
         <source>You have reached the maximum number of 3 EV chargers. The device will be removed again.</source>
         <translation>Du hast die maximale Anzahl von 3 Wallboxen erreicht. Das Gerät wird wieder entfernt.</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="685"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="692"/>
         <source>The EEBUS device could not be set up. Please check the device and try again.</source>
         <translation>Das EEBUS-Gerät konnte nicht eingerichtet werden. Bitte überprüfen Sie das Gerät und versuchen Sie es erneut.</translation>
     </message>
@@ -6771,7 +6768,7 @@ Die Preisgrenze ist solange gültig, auch nach ab und wieder anstecken, bis eine
         <translation>EEBUS Gerät</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="629"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="636"/>
         <source>Setting up EEBUS device...</source>
         <translation>EEBUS Gerät wird eingerichtet...</translation>
     </message>
@@ -6950,8 +6947,8 @@ Die Preisgrenze ist solange gültig, auch nach ab und wieder anstecken, bis eine
     <name>SetupWizardBase</name>
     <message>
         <location filename="../wizards/SetupWizardBase.qml" line="48"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="397"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="662"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="407"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="672"/>
         <source>Next</source>
         <translation>Weiter</translation>
     </message>
@@ -6961,133 +6958,133 @@ Die Preisgrenze ist solange gültig, auch nach ab und wieder anstecken, bis eine
         <translation>Abbrechen</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="288"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="299"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="292"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="303"/>
         <source>Available models</source>
         <translation>Verfügbare Modelle</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="298"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="302"/>
         <source>Please select your model</source>
         <translation>Bitte Modell auswählen</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="413"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="466"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="423"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="476"/>
         <source>Discover %1</source>
         <translation>%1 einrichten</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="422"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="432"/>
         <source>Discovery options</source>
         <translation>Suchparameter</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="474"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="484"/>
         <source>The following devices were found:</source>
         <translation>Folgende Geräte wurden gefunden:</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="508"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="518"/>
         <source>Searching for things...</source>
         <translation>Suche Geräte...</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="516"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="526"/>
         <source>Too bad...</source>
         <translation>Schade!</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="525"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="535"/>
         <source>No device was found. Please check if you have selected the correct type and if the device is connected to the correct port and go to &apos;Search again&apos;.</source>
         <translation>Es wurde kein Gerät gefunden. Überprüfen Sie bitte, ob Sie den korrekten Typ ausgewählt haben und ob das Gerät mit dem richtigen Anschluss verbunden ist und gehen auf &apos;erneut suchen&apos;.</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="458"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="468"/>
         <source>Search again</source>
         <translation>Erneut suchen</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="573"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="754"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="841"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="583"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="764"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="851"/>
         <source>Reconfigure %1</source>
         <translation>%1 neu einrichten</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="573"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="583"/>
         <source>Set up %1</source>
         <translation>%1 einrichten</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="583"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="593"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="599"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="609"/>
         <source>Please change name if necessary</source>
         <translation>Wenn notwendig, bitte den Namen ändern</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="611"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="621"/>
         <source>Thing parameters</source>
         <translation>Gerät parameter</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="553"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="746"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="563"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="756"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="763"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="773"/>
         <source>Login required</source>
         <translation>Anmeldung erforderlich</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="779"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="780"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="789"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="790"/>
         <source>Username</source>
         <translation>Benutzername</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="854"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="864"/>
         <source>Uh oh</source>
         <translation>Uh oh</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="863"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="873"/>
         <source>Something went wrong setting up this thing...</source>
         <translation>Etwas ist schiefgelaufen...</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="817"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="827"/>
         <source>Retry</source>
         <translation>Erneut versuchen</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="825"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="835"/>
         <source>Ok</source>
         <translation>Ok</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="854"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="864"/>
         <source>“%1” added!</source>
         <translation>„%1“ hinzugefügt!</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="863"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="873"/>
         <source>All done. You can now start using “%1”.</source>
         <translation>Sie können „%1“ nun benutzen.</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="887"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="897"/>
         <source>OAuth Authentication</source>
         <translation>OAuth-Authentifizierung</translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="896"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="906"/>
         <source>Please complete authentication in your browser</source>
         <translation>Bitte führen Sie die Authentifizierung in Ihrem Browser durch</translation>
     </message>

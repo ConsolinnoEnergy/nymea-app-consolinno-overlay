@@ -80,12 +80,12 @@
 <context>
     <name>AddNewThings</name>
     <message>
-        <location filename="../thingconfiguration/AddNewThings.qml" line="42"/>
+        <location filename="../thingconfiguration/AddNewThings.qml" line="49"/>
         <source>Set up new device</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/AddNewThings.qml" line="206"/>
+        <location filename="../thingconfiguration/AddNewThings.qml" line="217"/>
         <source>Search</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2085,7 +2085,7 @@ Your %3 Team</source>
 <context>
     <name>ConEMSState</name>
     <message>
-        <location filename="../thingconfiguration/ConEMSState.qml" line="61"/>
+        <location filename="../thingconfiguration/ConEMSState.qml" line="60"/>
         <source>ConEMS State</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4214,146 +4214,146 @@ Use a timeout value greater or equal to 10 ms.</source>
 <context>
     <name>ConsolinnoSetupWizard</name>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="233"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="256"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="303"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="237"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="260"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="307"/>
         <source>Discover %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="264"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="268"/>
         <source>Discovery options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="240"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="244"/>
         <source>Next</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="307"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="311"/>
         <source>Add thing manually</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="353"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="357"/>
         <source>Searching for things...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="360"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="364"/>
         <source>Too bad...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="367"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="371"/>
         <source>No things of this kind could be found...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="378"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="382"/>
         <source>Make sure your things are set up and connected, try searching again or go back and pick a different kind of thing.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="297"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="301"/>
         <source>Search again</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="393"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="545"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="614"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="689"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="397"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="549"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="618"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="693"/>
         <source>Reconfigure %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="393"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="545"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="614"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="689"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="397"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="549"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="618"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="693"/>
         <source>Set up %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="430"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="434"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="441"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="445"/>
         <source>Please change name if necessary</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="455"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="459"/>
         <source>Thing parameters</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="526"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="530"/>
         <source>Reset values to default</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="710"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="714"/>
         <source>“%1” reconfigured!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="710"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="714"/>
         <source>“%1” added!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="719"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="723"/>
         <source>All done. You can now start using “%1”.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="400"/>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="552"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="404"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="556"/>
         <source>OK</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="570"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="574"/>
         <source>Login required</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="587"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="591"/>
         <source>Username</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="625"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="629"/>
         <source>OAuth is not supported on this platform. Please use this app on a different device to set up this thing.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="711"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="715"/>
         <source>Uh oh</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="719"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="723"/>
         <source>Something went wrong setting up this thing...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="672"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="676"/>
         <source>Retry</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="682"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="686"/>
         <source>Ok</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="320"/>
+        <location filename="../thingconfiguration/ConsolinnoSetupWizard.qml" line="324"/>
         <source>The following devices were found:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4912,12 +4912,12 @@ Use a timeout value greater or equal to 10 ms.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="179"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="184"/>
         <source>Remove thing?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="180"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="185"/>
         <source>Are you sure you want to remove %1 and all associated settings?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4932,7 +4932,7 @@ Use a timeout value greater or equal to 10 ms.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DynamicElectricityRate.qml" line="148"/>
+        <location filename="../optimization/DynamicElectricityRate.qml" line="149"/>
         <source>Add</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5021,86 +5021,86 @@ Use a timeout value greater or equal to 10 ms.</source>
 <context>
     <name>EpexDayAheadSetup</name>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="156"/>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="367"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="160"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="371"/>
         <source>Reconfigure %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="157"/>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="367"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="161"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="371"/>
         <source>Set up %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="170"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="174"/>
         <source>Reset values to default</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="389"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="393"/>
         <source>“%1” reconfigured!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="389"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="393"/>
         <source>“%1” added!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="390"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="394"/>
         <source>Uh oh</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="400"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="404"/>
         <source>All done. You can now start using “%1”.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="401"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="405"/>
         <source>Something went wrong setting up this thing...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="433"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="437"/>
         <source>Ok</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="345"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="349"/>
         <source>Incomplete Price Information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="346"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="350"/>
         <source>At least one of your values for levies or grid fees is set to 0. As a result, the total price shown will not be complete. Please note that the actual final price may be higher.
 
 Would you like to continue anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="267"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="271"/>
         <source>Parameters</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="421"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="425"/>
         <source>Retry</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="243"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="247"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="255"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="259"/>
         <source>Please change name if necessary</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="186"/>
+        <location filename="../thingconfiguration/EpexDayAheadSetup.qml" line="190"/>
         <source>Apply changes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6619,7 +6619,7 @@ Would you like to continue anyway?</source>
     <name>SetupEEBUSWizard</name>
     <message>
         <location filename="../wizards/SetupEEBUSWizard.qml" line="64"/>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="725"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="732"/>
         <source>EEBUS Devices</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6707,32 +6707,37 @@ Would you like to continue anyway?</source>
         <location filename="../wizards/SetupEEBUSWizard.qml" line="340"/>
         <location filename="../wizards/SetupEEBUSWizard.qml" line="449"/>
         <location filename="../wizards/SetupEEBUSWizard.qml" line="491"/>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="710"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="717"/>
         <source>OK</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="644"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="538"/>
+        <source>Setup requires the Pro feature.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="651"/>
         <source>The EEBUS device has been successfully set up:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="740"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="747"/>
         <source>An error occurred while setting up the EEBUS device. Please try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="548"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="555"/>
         <source>At the moment, %1 can only control one heat pump. Support for multiple heat pumps is planned for future releases. The device will be removed again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="542"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="549"/>
         <source>You have reached the maximum number of 3 EV chargers. The device will be removed again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="685"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="692"/>
         <source>The EEBUS device could not be set up. Please check the device and try again.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6742,7 +6747,7 @@ Would you like to continue anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupEEBUSWizard.qml" line="629"/>
+        <location filename="../wizards/SetupEEBUSWizard.qml" line="636"/>
         <source>Setting up EEBUS device...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6921,8 +6926,8 @@ Would you like to continue anyway?</source>
     <name>SetupWizardBase</name>
     <message>
         <location filename="../wizards/SetupWizardBase.qml" line="48"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="397"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="662"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="407"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="672"/>
         <source>Next</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6932,133 +6937,133 @@ Would you like to continue anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="288"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="299"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="292"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="303"/>
         <source>Available models</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="298"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="302"/>
         <source>Please select your model</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="413"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="466"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="423"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="476"/>
         <source>Discover %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="422"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="432"/>
         <source>Discovery options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="474"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="484"/>
         <source>The following devices were found:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="508"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="518"/>
         <source>Searching for things...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="516"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="526"/>
         <source>Too bad...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="525"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="535"/>
         <source>No device was found. Please check if you have selected the correct type and if the device is connected to the correct port and go to &apos;Search again&apos;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="458"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="468"/>
         <source>Search again</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="573"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="754"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="841"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="583"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="764"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="851"/>
         <source>Reconfigure %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="573"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="583"/>
         <source>Set up %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="583"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="593"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="599"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="609"/>
         <source>Please change name if necessary</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="611"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="621"/>
         <source>Thing parameters</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="553"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="746"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="563"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="756"/>
         <source>OK</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="763"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="773"/>
         <source>Login required</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="779"/>
-        <location filename="../wizards/SetupWizardBase.qml" line="780"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="789"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="790"/>
         <source>Username</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="854"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="864"/>
         <source>Uh oh</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="863"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="873"/>
         <source>Something went wrong setting up this thing...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="817"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="827"/>
         <source>Retry</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="825"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="835"/>
         <source>Ok</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="854"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="864"/>
         <source>“%1” added!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="863"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="873"/>
         <source>All done. You can now start using “%1”.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="887"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="897"/>
         <source>OAuth Authentication</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../wizards/SetupWizardBase.qml" line="896"/>
+        <location filename="../wizards/SetupWizardBase.qml" line="906"/>
         <source>Please complete authentication in your browser</source>
         <translation type="unfinished"></translation>
     </message>
