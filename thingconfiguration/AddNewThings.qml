@@ -200,6 +200,12 @@ Page {
         includeProvidedInterfaces: true
     }
     ThingClassesProxy {
+        id: thingClassesProxyFeedInTariffs
+        engine: _engine
+        filterInterface: "feedintariff"
+        includeProvidedInterfaces: true
+    }
+    ThingClassesProxy {
         id: thingClassesProxySmartHeatingRod
         engine: _engine
         filterInterface: "heatingrod"
@@ -279,6 +285,9 @@ Page {
                             }
                             for (let i = 0; i < thingClassesProxyElectrics.count; i++) {
                                 thingsListId[thingsListId.length] = thingClassesProxyElectrics.get(i).id.toString();
+                            }
+                            for (let i = 0; i < thingClassesProxyFeedInTariffs.count; i++) {
+                                thingsListId[thingsListId.length] = thingClassesProxyFeedInTariffs.get(i).id.toString();
                             }
                             limitedThingClassIds = thingsListId;
                         }
