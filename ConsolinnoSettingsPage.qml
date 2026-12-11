@@ -80,8 +80,8 @@ MainViewBase {
 
                     CoCard {
                         Layout.fillWidth: true
-                        text: qsTr("Dynamic electricity tariff")
-                        helpText: qsTr("Set up a dynamic electicity tariff for the system to operate with.")
+                        text: qsTr("Tariffs and export payments")
+                        helpText: qsTr("Configure the electricity tariff and export tariff that the system should use.")
                         iconLeft: "/icons/euro.svg"
                         showChildrenIndicator: true
                         onClicked: pageStack.push(Qt.resolvedUrl("optimization/DynamicElectricityRate.qml"))
