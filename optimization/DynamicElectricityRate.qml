@@ -17,8 +17,6 @@ StackView {
 
     initialItem: setUpComponent
 
-    readonly property string epexDayAheadThingClassId: "{678dd2a6-b162-4bfb-98cc-47f225f9008c}"
-
     ThingsProxy {
         id: feedInTariffThings
         engine: _engine
@@ -107,11 +105,9 @@ StackView {
                                     }
 
                                     onClicked: {
-                                        var isEpexDayAheadThing =
-                                                thing.thingClassId.toString() === root.epexDayAheadThingClassId;
-                                        var pageUrl = isEpexDayAheadThing ?
-                                                    "qrc:///ui/thingconfiguration/EpexDayAheadSetup.qml" :
-                                                    "qrc:///ui/thingconfiguration/ConsolinnoSetupWizard.qml";
+                                        const pageUrl = ThingUtils.needsVariableGridFeeThingSetup(thing.thingClass) ?
+                                                          "qrc:///ui/thingconfiguration/VariableGridFeeThingSetup.qml" :
+                                                          "qrc:///ui/thingconfiguration/ConsolinnoSetupWizard.qml";
                                         var page = pageStack.push(Qt.resolvedUrl(pageUrl),
                                                                   { thing: thing });
                                         page.done.connect(function() {
@@ -174,11 +170,9 @@ StackView {
                                         console.warn("Cannot set up thing class: Pro feature unavailable");
                                         return;
                                     }
-                                    var isEpexDayAheadThing =
-                                            thingClass.id.toString() === root.epexDayAheadThingClassId;
-                                    var pageUrl = isEpexDayAheadThing ?
-                                                "qrc:///ui/thingconfiguration/EpexDayAheadSetup.qml" :
-                                                "qrc:///ui/thingconfiguration/ConsolinnoSetupWizard.qml";
+                                    const pageUrl = ThingUtils.needsVariableGridFeeThingSetup(thingClass) ?
+                                                      "qrc:///ui/thingconfiguration/VariableGridFeeThingSetup.qml" :
+                                                      "qrc:///ui/thingconfiguration/ConsolinnoSetupWizard.qml";
                                     var page = pageStack.push(Qt.resolvedUrl(pageUrl), { thingClass: thingClass });
                                     page.done.connect(function() {
                                         pageStack.pop();

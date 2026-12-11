@@ -284,7 +284,7 @@
         <file>thingconfiguration/ConsolinnoThingClassDetailsPage.qml</file>
         <file>delegates/CoParamDelegate.qml</file>
         <file>devicepages/ConsolinnoDeviceLogPage.qml</file>
-        <file>thingconfiguration/EpexDayAheadSetup.qml</file>
+        <file>thingconfiguration/VariableGridFeeThingSetup.qml</file>
         <file>utils/DynPricingUtils.js</file>
         <file>utils/ThingUtils.qml</file>
         <file>utils/UiUtils.qml</file>
