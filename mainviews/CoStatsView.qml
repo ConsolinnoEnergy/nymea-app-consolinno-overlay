@@ -226,7 +226,7 @@ MainViewBase {
     // ("periodSelector.sampleRate" - same tab-identity value used to guard
     // the chart bindings themselves, see the series:/stacks: bindings
     // below). This runs on every reference-date navigation *and* every tab
-    // switch (see the Connections block below), so - unlike the chart
+    // switch (via "scheduleReload()" below), so - unlike the chart
     // bindings, which can simply stay unevaluated while hidden - a
     // section's data is always (re-)fetched for the current reference date
     // by the time its tab becomes active, it's just not fetched while some
@@ -262,25 +262,40 @@ MainViewBase {
         }
     }
 
-    onVisibleChanged: {
+    // Single entry point for every trigger that requires (re-)fetching the
+    // KPIs and bar-chart data. Deferred and coalesced via Qt.callLater():
+    // a single tab switch in "periodSelector" changes "sampleRate",
+    // "referenceDate" and "from/toTimestamp" one after another, passing
+    // through transient, inconsistent states (e.g. "referenceDate" briefly
+    // landing on "minDate" in 2016/2017 while the new sampleRate is already
+    // active). Fetching synchronously on each of those notifications sent
+    // real backend requests for those transient periods, which also queued
+    // up behind each other and discarded the log caches of the actually
+    // selected period. Deferring to the next event loop iteration means
+    // only the final, settled selection is ever fetched - exactly once,
+    // no matter how many of the triggers below fired in between.
+    function scheduleReload() {
+        Qt.callLater(root.reload)
+    }
+
+    function reload() {
         root.fetchKpis()
         root.fetchBarLogs()
     }
 
+    onVisibleChanged: root.scheduleReload()
+
     Connections {
         target: _engine ? _engine.jsonRpcClient : null
-        function onConnectedChanged() {
-            root.fetchKpis()
-            root.fetchBarLogs()
-        }
+        function onConnectedChanged() { root.scheduleReload() }
     }
 
     Connections {
         target: periodSelector
-        function onFromTimestampChanged() { root.fetchKpis() }
-        function onToTimestampChanged() { root.fetchKpis() }
-        function onReferenceDateChanged() { root.fetchBarLogs() }
-        function onSampleRateChanged() { root.fetchBarLogs() }
+        function onFromTimestampChanged() { root.scheduleReload() }
+        function onToTimestampChanged() { root.scheduleReload() }
+        function onReferenceDateChanged() { root.scheduleReload() }
+        function onSampleRateChanged() { root.scheduleReload() }
     }
 
     Flickable {
@@ -470,7 +485,25 @@ MainViewBase {
                                     Layout.fillWidth: true
                                     Layout.preferredHeight: Style.numbers.components_Statistics_Chart_height_default
 
-                                    selectedDay: periodSelector.referenceDate
+                                    // Only follows the period selector while the
+                                    // Day tab is active. A plain binding would
+                                    // also move this (hidden) chart to the first
+                                    // day of the selected week/month/year on the
+                                    // other tabs, triggering a pointless
+                                    // "onVisibleRangeChanged" fetch that also
+                                    // discards the cached logs of the day shown
+                                    // here - forcing a full re-fetch on return.
+                                    // With "when" false the last value is kept
+                                    // (RestoreNone), so switching back to the
+                                    // same day fetches nothing. "delayed" skips
+                                    // the selector's transient states while it
+                                    // switches tabs.
+                                    Binding on selectedDay {
+                                        value: periodSelector.referenceDate
+                                        when: periodSelector.sampleRate === EnergyLogs.SampleRate1Day
+                                        delayed: true
+                                        restoreMode: Binding.RestoreNone
+                                    }
                                     // Right axis is only meaningful once the
                                     // Battery SoC series (see
                                     // "computeEnergyBalanceLineSeries" below) is
