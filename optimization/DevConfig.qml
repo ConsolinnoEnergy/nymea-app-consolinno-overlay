@@ -84,6 +84,7 @@ GenericConfigPage {
                     delegate: Item {
                         id: chargingDelegate
 
+                        readonly property Thing evChargerThing: engine.thingManager.things.getThing(model.evChargerThingId)
                         readonly property var cfg: hemsManager.chargingConfigurations.getChargingConfiguration(model.evChargerThingId)
                         property int localDurationMinAfterTurnOn: cfg ? cfg.durationMinAfterTurnOn : 0
                         property int localSwitchDelayPhase: cfg ? cfg.switchDelayPhase : 0
@@ -103,7 +104,7 @@ GenericConfigPage {
                             anchors.left: parent.left
                             anchors.right: parent.right
                             contentTopMargin: Style.smallMargins
-                            headerText: qsTr("Charging") + (hemsManager.chargingConfigurations.count > 1 ? " (" + model.evChargerThingId + ")" : "")
+                            headerText: qsTr("Charging") + " (" + chargingDelegate.evChargerThing.name + ")"
 
                             ColumnLayout {
                                 anchors.left: parent.left
