@@ -1737,20 +1737,19 @@ GenericConfigPage {
                                                 labelFormat: ""
                                                 gridLineColor: Style.tileOverlayColor
                                                 labelsVisible: false
-                                                tickCount: 5
+                                                tickCount: 6
                                                 lineVisible: false
                                                 titleVisible: false
                                                 shadesVisible: false
 
                                                 function adjustMax(minPrice,maxPrice) {
-                                                    // force yaxis steps to multiples of 5
-                                                    let step = Math.ceil(maxPrice / 4);
-                                                    const rest = step % 5;
-                                                    if(rest !== 0) {
-                                                        step += 5 - rest;
-                                                    }
+                                                    const intervalCount = tickCount - 1;
+                                                    const upperPrice = Math.max(0, maxPrice);
+                                                    const headroom = Math.max(1, upperPrice * 0.05);
+                                                    let step = Math.ceil((upperPrice + headroom) / intervalCount);
+                                                    step += (5 - step % 5) % 5;
 
-                                                    max = step * 4;
+                                                    max = step * intervalCount;
                                                 }
                                             }
 
