@@ -1347,6 +1347,8 @@ void HemsManager::initJsonRpcCommunication()
         qCDebug(dcHems()) << "JsonRpcClient not ready yet";
         m_engine->jsonRpcClient()->unregisterNotificationHandler(this);
         resetFeatureStatus();
+        // A fetch interrupted by the disconnect will never complete, so its flag must
+        // not survive into the next connection (it would block the re-fetch there).
         if (m_fetchingData) {
             m_fetchingData = false;
             emit fetchingDataChanged();
@@ -1379,6 +1381,7 @@ void HemsManager::initJsonRpcCommunication()
 
     // Guard against being called again while a fetch is already running (e.g. reconnect).
     if (m_fetchingData) {
+        qCDebug(dcHems()) << "Hems data fetch already running — skipping.";
         return;
     }
 
