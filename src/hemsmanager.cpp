@@ -121,6 +121,11 @@ void HemsManager::setEngine(Engine *engine)
                    this, &HemsManager::onThingManagerFetchingDataChanged);
     }
 
+    if (m_fetchingData) {
+        m_fetchingData = false;
+        emit fetchingDataChanged();
+    }
+
     m_engine = engine;
     emit engineChanged();
 
@@ -1303,12 +1308,22 @@ void HemsManager::initJsonRpcCommunication()
     if (!m_engine->jsonRpcClient()->connected()) {
         qCDebug(dcHems()) << "JsonRpcClient not ready yet";
         m_engine->jsonRpcClient()->unregisterNotificationHandler(this);
+        // A fetch interrupted by the disconnect will never complete, so its flag must
+        // not survive into the next connection (it would block the re-fetch there).
+        if (m_fetchingData) {
+            m_fetchingData = false;
+            emit fetchingDataChanged();
+        }
         return;
     }
     if (!m_engine->jsonRpcClient()->experiences().contains("Hems")) {
         qCWarning(dcHems()) << "Hems experience not available on core system.";
         m_available = true;
         emit availableChanged();
+        if (m_fetchingData) {
+            m_fetchingData = false;
+            emit fetchingDataChanged();
+        }
         return;
     }
 
@@ -1326,6 +1341,7 @@ void HemsManager::initJsonRpcCommunication()
 
     // Guard against being called again while a fetch is already running (e.g. reconnect).
     if (m_fetchingData) {
+        qCDebug(dcHems()) << "Hems data fetch already running — skipping.";
         return;
     }
 
