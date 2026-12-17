@@ -19,6 +19,11 @@ set(NYMEA_APP_BINARY_NAME "${APPLICATION_NAME}" CACHE STRING "Compiled executabl
 
 set(ORGANISATION_NAME "consolinno" CACHE STRING "Organisation name" FORCE)
 
+# URL scheme of the support session deep link opened by the service portal
+# (<scheme>://connect?env=...&code=...). Empty disables the feature. The MSIX
+# protocol registration (build_windows_msix.ps1) reads this value as well.
+set(NYMEA_DEEP_LINK_SCHEME "consolinno-energy" CACHE STRING "URL scheme for support session deep links" FORCE)
+
 # Version handling is identical for every variant, so it lives in a shared
 # file in the overlay itself rather than being duplicated here.
 include("${NYMEA_OVERLAY_PATH}/overlay-version.cmake")

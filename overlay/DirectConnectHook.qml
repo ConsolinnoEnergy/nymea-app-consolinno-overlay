@@ -1,165 +1,174 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
-// Overlay hook for the direct connect deep link handoff
-// (consolinno-energy://connect?env=<test|qa|prod>&code=<handoff-code>).
+// Overlay hook for the support session deep link
+// (<scheme>://connect?env=<test|qa|prod>&code=<handoff-code>).
 //
-// The actual redeem request is done in C++ (DirectConnect). This hook creates a
-// hidden, ephemeral session slot, applies the redeemed token, connects and only
-// switches to it once the connection is established. On any failure the
-// previous device stays active.
+// Only loaded for the single ephemeral host of a support session process. The
+// redeem request is done in C++ (DirectConnect); this hook applies the session
+// token, connects and covers the session view with progress or a persistent
+// error until the device is connected.
 
 import QtQuick
+import QtQuick.Controls
+import QtQuick.Layouts
 
 import Nymea
-import NymeaApp.Utils
+import "../components"
 
-Item {
+Rectangle {
     id: hook
 
     property var engine: null
     property var nymeaDiscovery: null
-    property var configuredHostsModel: null
-    property var rootItem: null
 
-    // Index of the ephemeral slot while a handoff session is active.
-    property int shadowIndex: -1
-    property var shadowClient: null
+    readonly property var client: engine ? engine.jsonRpcClient : null
+    readonly property bool failed: DirectConnect.state === DirectConnect.StateFailed
 
-    visible: false
-    width: 0
-    height: 0
+    visible: DirectConnect.state !== DirectConnect.StateConnected
+    color: Style.backgroundColor
+
+    // Swallow all input for the covered session view
+    MouseArea {
+        anchors.fill: parent
+        acceptedButtons: Qt.AllButtons
+        hoverEnabled: true
+        onWheel: (wheel) => wheel.accepted = true
+    }
 
     Component.onCompleted: {
-        if (DirectConnect.requestPending) {
+        if (DirectConnect.state === DirectConnect.StateIdle) {
             DirectConnect.start()
+        } else if (DirectConnect.state === DirectConnect.StateConnecting) {
+            connectToDevice()
         }
     }
 
     Connections {
         target: DirectConnect
 
-        function onRequestPendingChanged() {
-            if (DirectConnect.requestPending) {
-                DirectConnect.start()
+        function onStateChanged() {
+            if (DirectConnect.state === DirectConnect.StateConnecting) {
+                hook.connectToDevice()
+            } else if (DirectConnect.state === DirectConnect.StateFailed) {
+                connectTimeout.stop()
+            }
+        }
+    }
+
+    Connections {
+        target: hook.client
+
+        function onConnectedChanged() {
+            if (hook.client.connected && DirectConnect.state === DirectConnect.StateConnecting) {
+                connectTimeout.stop()
+                DirectConnect.setConnected()
             }
         }
 
-        function onReadyChanged() {
-            if (DirectConnect.ready) {
-                hook.openSession()
+        function onAuthenticationRequiredChanged() {
+            if (hook.client.authenticationRequired) {
+                hook.client.disconnectFromHost()
+                DirectConnect.fail("auth-rejected", "session token not accepted by the device")
             }
         }
 
-        function onErrorStringChanged() {
-            if (DirectConnect.errorString.length > 0) {
-                hook.abortSession(true)
+        function onCurrentHostChanged() {
+            // Without a host the session view would fall back to the connection wizard
+            if (hook.client.currentHost === null && DirectConnect.state === DirectConnect.StateConnected) {
+                DirectConnect.fail("disconnected", "connection closed")
             }
         }
     }
 
     Timer {
         id: connectTimeout
-        interval: 12000
+        interval: 20000
         repeat: false
         onTriggered: {
-            console.warn("DirectConnect: connection timeout")
-            hook.abortSession(true)
+            hook.client.disconnectFromHost()
+            DirectConnect.fail("connect-timeout", "device not connected within " + interval + " ms")
         }
     }
 
-    Timer {
-        id: viewTimer
-        property int attempts: 0
-        interval: 100
-        repeat: true
-        onTriggered: {
-            attempts++
-            var mainPage = hook.rootItem ? hook.rootItem.mainPage : null
-            if (mainPage && mainPage.tabsModel && mainPage.tabsModel.count > 0) {
-                stop()
-                mainPage.goToView(DirectConnect.view, undefined, true)
-                // The request is fully handled; allow a future deep link.
-                DirectConnect.reset()
-            } else if (attempts > 30) {
-                stop()
-                DirectConnect.reset()
-            }
-        }
-    }
-
-    function openSession() {
-        if (!configuredHostsModel || !nymeaDiscovery) {
-            console.warn("DirectConnect: missing context, aborting")
-            abortSession(true)
+    function connectToDevice() {
+        if (!client || !nymeaDiscovery) {
+            DirectConnect.fail("internal", "missing engine or discovery")
             return
         }
-
-        // A new request while a session is active: drop the old one first.
-        if (shadowIndex >= 0) {
-            abortSession(false)
-        }
-
-        var shadow = configuredHostsModel.createEphemeralHost()
-        shadowIndex = configuredHostsModel.indexOf(shadow)
-        DirectConnect.shadowIndex = shadowIndex
-
-        var client = shadow.engine.jsonRpcClient
-        shadowClient = client
-
         if (!DirectConnect.applyToken(client)) {
-            console.warn("DirectConnect: could not apply the session token")
-            abortSession(true)
+            DirectConnect.fail("internal", "session token could not be applied")
             return
         }
-
-        var host = nymeaDiscovery.nymeaHosts.createCloudHost("HEMS", DirectConnect.tunnelUrl())
-        client.connectToHost(host)
+        var host = nymeaDiscovery.nymeaHosts.createCloudHost(Configuration.systemName, DirectConnect.tunnelUrl())
         connectTimeout.start()
-
-        client.connectedChanged.connect(function() { hook.onClientConnectedChanged() })
-        client.authenticationRequiredChanged.connect(function() { hook.onAuthenticationRequiredChanged() })
+        client.connectToHost(host)
     }
 
-    function onClientConnectedChanged() {
-        if (!shadowClient || !shadowClient.connected) {
-            return
+    function errorText(reason) {
+        switch (reason) {
+        case "invalid-link":
+            return qsTr("The link is invalid. Please open the connection again from the service portal.")
+        case "invalid-code":
+            return qsTr("The link has expired or has already been used. Please open the connection again from the service portal.")
+        case "timeout":
+        case "network":
+            return qsTr("The server could not be reached. Please check the internet connection and open the connection again from the service portal.")
+        case "server-error":
+        case "invalid-response":
+            return qsTr("The server could not process the request. Please open the connection again from the service portal.")
+        case "connect-timeout":
+            return qsTr("The device could not be reached. It may be offline.")
+        case "auth-rejected":
+            return qsTr("The device rejected the access.")
+        case "disconnected":
+            return qsTr("The connection to the device has been closed.")
         }
-        connectTimeout.stop()
-        // Switch only after the connection is up: on failure the previous
-        // device stays untouched.
-        configuredHostsModel.currentIndex = shadowIndex
-        viewTimer.attempts = 0
-        viewTimer.start()
+        return qsTr("The support session could not be started.")
     }
 
-    function onAuthenticationRequiredChanged() {
-        if (shadowClient && shadowClient.authenticationRequired) {
-            console.warn("DirectConnect: session token rejected, aborting")
-            abortSession(true)
-        }
-    }
+    ColumnLayout {
+        anchors.centerIn: parent
+        width: Math.min(parent.width - 2 * Style.margins, 400)
+        spacing: Style.margins
 
-    function abortSession(clearRequest) {
-        connectTimeout.stop()
-        viewTimer.stop()
-
-        if (shadowClient) {
-            shadowClient.disconnectFromHost()
-            shadowClient = null
+        BusyIndicator {
+            Layout.alignment: Qt.AlignHCenter
+            visible: !hook.failed
+            running: visible
         }
 
-        if (shadowIndex >= 0) {
-            var index = shadowIndex
-            shadowIndex = -1
-            DirectConnect.shadowIndex = -1
-            if (configuredHostsModel && index < configuredHostsModel.count
-                    && configuredHostsModel.currentIndex !== index) {
-                configuredHostsModel.removeHost(index)
+        Label {
+            Layout.fillWidth: true
+            horizontalAlignment: Text.AlignHCenter
+            wrapMode: Text.WordWrap
+            font: Style.newH2Font
+            color: Style.foregroundColor
+            text: {
+                if (hook.failed) {
+                    return qsTr("Support session failed")
+                }
+                if (DirectConnect.state === DirectConnect.StateConnecting) {
+                    return qsTr("Connecting to the device…")
+                }
+                return qsTr("Starting support session…")
             }
         }
 
-        if (clearRequest) {
-            DirectConnect.reset()
+        Label {
+            Layout.fillWidth: true
+            horizontalAlignment: Text.AlignHCenter
+            wrapMode: Text.WordWrap
+            font: Style.newParagraphFont
+            color: Style.foregroundColor
+            visible: hook.failed
+            text: hook.errorText(DirectConnect.errorReason)
+        }
+
+        CoNavbarButton {
+            Layout.fillWidth: true
+            visible: hook.failed
+            text: qsTr("Close")
+            onClicked: Qt.quit()
         }
     }
 }
