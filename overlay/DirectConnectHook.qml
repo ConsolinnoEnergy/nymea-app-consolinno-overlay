@@ -1,3 +1,4 @@
+// Copyright (C) 2026 Consolinno Energy GmbH
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
 // Overlay hook for the support session deep link
