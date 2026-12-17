@@ -676,7 +676,7 @@
     </message>
     <message>
         <location filename="../optimization/ChargingConfigView.qml" line="1016"/>
-        <location filename="../optimization/ChargingConfigView.qml" line="2076"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="2075"/>
         <source>Please select a car</source>
         <translation>Bitte wählen Sie ein Auto aus</translation>
     </message>
@@ -818,12 +818,12 @@
         <translation>Keine Daten verfügbar</translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="2004"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="2003"/>
         <source>No prices available, yet</source>
         <translation>Noch keine Preise verfügbar</translation>
     </message>
     <message>
-        <location filename="../optimization/ChargingConfigView.qml" line="2023"/>
+        <location filename="../optimization/ChargingConfigView.qml" line="2022"/>
         <source>ct/kWh</source>
         <translation>ct/kWh</translation>
     </message>
@@ -4739,105 +4739,105 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="106"/>
+        <location filename="../optimization/DevConfig.qml" line="107"/>
         <source>Charging</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="115"/>
+        <location filename="../optimization/DevConfig.qml" line="116"/>
         <source>Desired phase count</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="125"/>
+        <location filename="../optimization/DevConfig.qml" line="126"/>
         <source>Min. runtime after turn-on</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="135"/>
+        <location filename="../optimization/DevConfig.qml" line="136"/>
         <source>Phase switch delay</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="145"/>
-        <location filename="../optimization/DevConfig.qml" line="247"/>
-        <location filename="../optimization/DevConfig.qml" line="327"/>
-        <location filename="../optimization/DevConfig.qml" line="406"/>
+        <location filename="../optimization/DevConfig.qml" line="146"/>
+        <location filename="../optimization/DevConfig.qml" line="248"/>
+        <location filename="../optimization/DevConfig.qml" line="328"/>
+        <location filename="../optimization/DevConfig.qml" line="407"/>
         <source>Save</source>
         <translation type="unfinished">Speichern</translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="163"/>
+        <location filename="../optimization/DevConfig.qml" line="164"/>
         <source>PV Surplus Dev Config</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="190"/>
+        <location filename="../optimization/DevConfig.qml" line="191"/>
         <source>Filter time constant</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="200"/>
+        <location filename="../optimization/DevConfig.qml" line="201"/>
         <source>Post-switch timeout</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="210"/>
+        <location filename="../optimization/DevConfig.qml" line="211"/>
         <source>PID Kp</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="219"/>
+        <location filename="../optimization/DevConfig.qml" line="220"/>
         <source>PID Ki</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="228"/>
+        <location filename="../optimization/DevConfig.qml" line="229"/>
         <source>PID Kd</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="237"/>
+        <location filename="../optimization/DevConfig.qml" line="238"/>
         <source>PID setpoint</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="288"/>
+        <location filename="../optimization/DevConfig.qml" line="289"/>
         <source>Battery</source>
         <translation type="unfinished">Batterie</translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="297"/>
+        <location filename="../optimization/DevConfig.qml" line="298"/>
         <source>Battery power margin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="307"/>
+        <location filename="../optimization/DevConfig.qml" line="308"/>
         <source>Battery power rate limit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="317"/>
+        <location filename="../optimization/DevConfig.qml" line="318"/>
         <source>Taper SoC</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="367"/>
+        <location filename="../optimization/DevConfig.qml" line="368"/>
         <source>Heating</source>
         <translation type="unfinished">Heizen</translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="376"/>
+        <location filename="../optimization/DevConfig.qml" line="377"/>
         <source>Mean SGR-2 power</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="386"/>
+        <location filename="../optimization/DevConfig.qml" line="387"/>
         <source>Mean SGR-3 power</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../optimization/DevConfig.qml" line="396"/>
+        <location filename="../optimization/DevConfig.qml" line="397"/>
         <source>Min. dwell duration</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4925,6 +4925,69 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
         <location filename="../optimization/DeviceSchedulesPage.qml" line="191"/>
         <source>No schedule slots available.</source>
         <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DirectConnectHook</name>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="110"/>
+        <source>The link is invalid. Please open the connection again from the service portal.</source>
+        <translation>Der Link ist ungültig. Bitte öffnen Sie die Verbindung erneut über das Service-Portal.</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="112"/>
+        <source>The link has expired or has already been used. Please open the connection again from the service portal.</source>
+        <translation>Der Link ist abgelaufen oder wurde bereits verwendet. Bitte öffnen Sie die Verbindung erneut über das Service-Portal.</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="115"/>
+        <source>The server could not be reached. Please check the internet connection and open the connection again from the service portal.</source>
+        <translation>Der Server ist nicht erreichbar. Bitte prüfen Sie die Internetverbindung und öffnen Sie die Verbindung erneut über das Service-Portal.</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="118"/>
+        <source>The server could not process the request. Please open the connection again from the service portal.</source>
+        <translation>Der Server konnte die Anfrage nicht verarbeiten. Bitte öffnen Sie die Verbindung erneut über das Service-Portal.</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="120"/>
+        <source>The device could not be reached. It may be offline.</source>
+        <translation>Das Gerät ist nicht erreichbar. Möglicherweise ist es offline.</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="122"/>
+        <source>The device rejected the access.</source>
+        <translation>Das Gerät hat den Zugriff abgelehnt.</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="124"/>
+        <source>The connection to the device has been closed.</source>
+        <translation>Die Verbindung zum Gerät wurde beendet.</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="126"/>
+        <source>The support session could not be started.</source>
+        <translation>Die Support-Sitzung konnte nicht gestartet werden.</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="148"/>
+        <source>Support session failed</source>
+        <translation>Support-Sitzung fehlgeschlagen</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="151"/>
+        <source>Connecting to the device…</source>
+        <translation>Verbinde mit dem Gerät…</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="153"/>
+        <source>Starting support session…</source>
+        <translation>Support-Sitzung wird gestartet…</translation>
+    </message>
+    <message>
+        <location filename="../overlay/DirectConnectHook.qml" line="170"/>
+        <source>Close</source>
+        <translation>Schließen</translation>
     </message>
 </context>
 <context>
