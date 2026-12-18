@@ -101,11 +101,9 @@ ConfigurationBase {
     property ListModel softwareLinksApp: ListModel {
         ListElement { component: "Suru icons"; url: "https://github.com/snwh/suru-icon-theme" }
         ListElement { component: "Ubuntu font"; url: "https://design.ubuntu.com/font" }
-        ListElement { component: "Oswald font"; url: "https://fonts.google.com/specimen/Oswald" }
-        ListElement { component: "QTZeroConf"; url: "https://github.com/jbagg/QtZeroConf" }
+        ListElement { component: "QTZeroConf"; url: "https://github.com/nymea/QtZeroConf" }
         ListElement { component: "Android OpenSSL"; url: "https://github.com/ConsolinnoEnergy/android_openssl" }
-        ListElement { component: "Firebase"; url: "https://github.com/firebase/firebase-cpp-sdk" }
-        ListElement { component: "OpenSSl"; url: "https://www.openssl.org/" }
+        ListElement { component: "OpenSSL"; url: "https://www.openssl.org/" }
         ListElement { component: "Nymea App"; url: "https://github.com/ConsolinnoEnergy/nymea-app" }
         ListElement { component: "Nymea Remoteproxy"; url: "https://github.com/ConsolinnoEnergy/nymea-remoteproxy" }
         ListElement { component: "Consolinno Overlay"; url: "https://github.com/ConsolinnoEnergy/nymea-app-consolinno-overlay" }
@@ -133,8 +131,8 @@ ConfigurationBase {
         ListElement {
             name: "Suru icons"
             url: "https://github.com/snwh/suru-icon-theme"
-            licenseName: "GNU General Public License, Version 3.0"
-            license: "GPL3"
+            licenseName: "Creative Commons Attribution-ShareAlike 3.0 Unported"
+            license: "CC-BY-SA-3.0"
         }
         ListElement {
             name: "Ubuntu font"
@@ -143,14 +141,8 @@ ConfigurationBase {
             license: "UFL"
         }
         ListElement {
-            name: "Oswald font"
-            url: "https://fonts.google.com/specimen/Oswald"
-            licenseName: "SIL Open Font License, Version 1.1"
-            license: "OFL"
-        }
-        ListElement {
             name: "QTZeroConf"
-            url: "https://github.com/jbagg/QtZeroConf"
+            url: "https://github.com/nymea/QtZeroConf"
             licenseName: "GNU Lesser General Public License, Version 3.0"
             license: "LGPL3"
         }
@@ -161,16 +153,10 @@ ConfigurationBase {
             license: "APACHE2"
         }
         ListElement {
-            name: "Firebase"
-            url: "https://github.com/firebase/firebase-cpp-sdk"
-            licenseName: "Apache License, Version 2.0"
-            license: "APACHE2"
-        }
-        ListElement {
             name: "OpenSSL"
             url: "https://www.openssl.org/"
-            licenseName: "OpenSSL"
-            license: "OpenSSL"
+            licenseName: "Apache License, Version 2.0"
+            license: "APACHE2"
         }
         ListElement {
             name: "Nymea App"
